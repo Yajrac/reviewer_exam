@@ -1,0 +1,139 @@
+{
+  "title": "Week 3 Quiz — RJ45 Color Codes",
+  "questions": [
+    {
+      "type": "mcq",
+      "question": "An RJ45 connector is a modular:",
+      "choices": ["Four-position, four-pin connector", "Six-position, four-pin connector", "Eight-position, eight-pin connector", "Eight-position, four-pin connector"],
+      "answer": 2,
+      "explanation": "RJ45 is an 8-position, 8-pin connector (8P8C) used for Cat5e or Cat6 cable."
+    },
+    {
+      "type": "id",
+      "question": "Other name for the RJ45 connector, based on its positions and contacts (e.g., 4P4C style).",
+      "answer": "8P8C",
+      "accept": ["8p 8c"],
+      "explanation": "8P8C means 8 positions, 8 contacts."
+    },
+    {
+      "type": "mcq",
+      "question": "Which RJ45 wiring standard is the default and most widely used?",
+      "choices": ["T568A", "T568B", "Rolled", "Loopback"],
+      "answer": 1,
+      "explanation": "T568B is the default. If unsure, choose T568B."
+    },
+    {
+      "type": "mcq",
+      "question": "T568A differs from T568B only in the order of the:",
+      "choices": ["Blue and brown pairs", "Green and orange pairs", "Blue and green pairs", "Orange and brown pairs"],
+      "answer": 1,
+      "explanation": "The green and orange pairs are swapped."
+    },
+    {
+      "type": "mcq",
+      "question": "What is Pin 1 in T568B?",
+      "choices": ["White Green", "White Orange", "Orange", "White Blue"],
+      "answer": 1,
+      "explanation": "T568B starts with White Orange, then Orange."
+    },
+    {
+      "type": "mcq",
+      "question": "What is Pin 1 in T568A?",
+      "choices": ["White Orange", "Green", "White Green", "Blue"],
+      "answer": 2,
+      "explanation": "T568A starts with White Green, then Green."
+    },
+    {
+      "type": "mcq",
+      "question": "What is Pin 2 in T568A?",
+      "choices": ["Green", "Orange", "White Orange", "Blue"],
+      "answer": 0,
+      "explanation": "T568A: 1 White Green, 2 Green."
+    },
+    {
+      "type": "mcq",
+      "question": "What is Pin 3 in T568B?",
+      "choices": ["White Orange", "Blue", "White Green", "Green"],
+      "answer": 2,
+      "explanation": "T568B: 1 White Orange, 2 Orange, 3 White Green."
+    },
+    {
+      "type": "mcq",
+      "question": "What is Pin 6 in T568B?",
+      "choices": ["Orange", "Green", "White Blue", "Brown"],
+      "answer": 1,
+      "explanation": "In T568B, pin 6 is Green. In T568A, pin 6 is Orange."
+    },
+    {
+      "type": "mcq",
+      "question": "Which is the complete T568B order (pins 1–8)?",
+      "choices": [
+        "White Orange, Orange, White Green, Blue, White Blue, Green, White Brown, Brown",
+        "White Green, Green, White Orange, Blue, White Blue, Orange, White Brown, Brown",
+        "White Orange, Orange, White Green, Green, White Blue, Blue, White Brown, Brown",
+        "Orange, White Orange, Green, White Green, Blue, White Blue, Brown, White Brown"
+      ],
+      "answer": 0,
+      "explanation": "T568B is WO, O, WG, B, WB, G, WBr, Br. The second choice is T568A."
+    },
+    {
+      "type": "mcq",
+      "question": "Which is the complete T568A order (pins 1–8)?",
+      "choices": [
+        "White Orange, Orange, White Green, Blue, White Blue, Green, White Brown, Brown",
+        "White Green, Green, White Orange, Blue, White Blue, Orange, White Brown, Brown",
+        "White Green, Green, White Blue, Blue, White Orange, Orange, White Brown, Brown",
+        "Green, White Green, Orange, Blue, White Blue, White Orange, Brown, White Brown"
+      ],
+      "answer": 1,
+      "explanation": "T568A is WG, G, WO, B, WB, O, WBr, Br."
+    },
+    {
+      "type": "tf",
+      "question": "Pins 4, 5, 7, and 8 are the same in both T568A and T568B.",
+      "answer": true,
+      "explanation": "Pin 4 Blue, pin 5 White Blue, pin 7 White Brown, and pin 8 Brown are the same in both. Only pins 1, 2, 3, and 6 change."
+    },
+    {
+      "type": "mcq",
+      "question": "A cable that uses the SAME wiring standard on both ends is a:",
+      "choices": ["Crossover cable", "Straight-through cable", "Rolled cable", "Loopback cable"],
+      "answer": 1,
+      "explanation": "A straight-through cable uses the same standard on both ends. It is the most common type."
+    },
+    {
+      "type": "mcq",
+      "question": "Using T568A on one end and T568B on the other creates a:",
+      "choices": ["Straight-through cable", "Crossover cable", "T1 cable", "Patch cable"],
+      "answer": 1,
+      "explanation": "A crossover cable uses two different color codes on its two ends."
+    },
+    {
+      "type": "mcq",
+      "question": "How many twisted pairs are inside an Ethernet cable?",
+      "choices": ["2", "4", "6", "8"],
+      "answer": 1,
+      "explanation": "There are 4 twisted pairs, making 8 wires in total."
+    },
+    {
+      "type": "tf",
+      "question": "You should untwist the wire pairs as much as possible before crimping.",
+      "answer": false,
+      "explanation": "Keep the twisted pairs together. Excessive untwisting can affect signal performance."
+    },
+    {
+      "type": "id",
+      "question": "A tool used after termination to verify continuity and wire mapping of a custom cable.",
+      "answer": "Cable tester",
+      "accept": ["ethernet cable tester", "network cable tester", "lan tester", "tester"],
+      "explanation": "A cable tester finds open wires, shorts, and reversed connections."
+    },
+    {
+      "type": "mcq",
+      "question": "When working on an EXISTING network, which wiring standard should you use?",
+      "choices": ["Always T568A", "Always T568B", "Match the standard already in use", "Use crossover for everything"],
+      "answer": 2,
+      "explanation": "On an existing network, match the standard already in use. For a new installation, follow the applicable standard and project requirements."
+    }
+  ]
+}

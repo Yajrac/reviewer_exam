@@ -1,0 +1,133 @@
+{
+  "title": "Week 2 Quiz — System Integration",
+  "questions": [
+    {
+      "type": "id",
+      "question": "The process of combining individual hardware and software components into one working computer system.",
+      "answer": "System integration",
+      "accept": ["system integrations"],
+      "explanation": "System integration makes all components compatible, connected, and able to exchange information."
+    },
+    {
+      "type": "id",
+      "question": "A communication pathway that transfers information between computer components.",
+      "answer": "Bus",
+      "accept": ["a bus", "buses", "system bus"],
+      "explanation": "Buses, together with ports and interfaces, are the system interconnections."
+    },
+    {
+      "type": "mcq",
+      "question": "Which bus carries the actual data?",
+      "choices": ["Address bus", "Control bus", "Data bus", "Power bus"],
+      "answer": 2,
+      "explanation": "The data bus carries the actual data."
+    },
+    {
+      "type": "mcq",
+      "question": "Which bus identifies the location where data should be read or written?",
+      "choices": ["Data bus", "Address bus", "Control bus", "Memory bus"],
+      "answer": 1,
+      "explanation": "The address bus identifies the location (the address)."
+    },
+    {
+      "type": "mcq",
+      "question": "The control bus carries:",
+      "choices": ["The actual data", "Memory addresses", "Control and timing signals", "Electrical power"],
+      "answer": 2,
+      "explanation": "The control bus carries control and timing signals."
+    },
+    {
+      "type": "mcq",
+      "question": "What is the correct order of the system integration steps?",
+      "choices": [
+        "Planning → Component selection → Installation & connection → Configuration → Testing",
+        "Component selection → Planning → Configuration → Installation & connection → Testing",
+        "Planning → Installation & connection → Component selection → Testing → Configuration",
+        "Testing → Planning → Component selection → Installation & connection → Configuration"
+      ],
+      "answer": 0,
+      "explanation": "Plan first, select compatible parts, install and connect them, configure, then test."
+    },
+    {
+      "type": "mcq",
+      "question": "Identifying whether the computer is for gaming, office work, or a server belongs to which step?",
+      "choices": ["Testing", "Planning", "Configuration", "Component selection"],
+      "answer": 1,
+      "explanation": "Planning identifies the purpose of the computer system."
+    },
+    {
+      "type": "mcq",
+      "question": "Setting up BIOS/UEFI, installing the OS, and configuring device drivers belong to which step?",
+      "choices": ["Installation and connection", "Testing", "Configuration", "Planning"],
+      "answer": 2,
+      "explanation": "Configuration covers BIOS/UEFI setup, OS installation, and driver configuration."
+    },
+    {
+      "type": "mcq",
+      "question": "Checking whether the system boots correctly and detects all components belongs to which step?",
+      "choices": ["Testing", "Configuration", "Component selection", "Planning"],
+      "answer": 0,
+      "explanation": "Testing checks booting, component detection, and reliable performance."
+    },
+    {
+      "type": "tf",
+      "question": "During component selection, the CPU must be supported by the motherboard's socket and chipset.",
+      "answer": true,
+      "explanation": "This is the module's example of choosing compatible hardware."
+    },
+    {
+      "type": "mcq",
+      "question": "Which component provides electrical power to the other components?",
+      "choices": ["GPU", "Motherboard", "Power Supply (PSU)", "SSD/HDD"],
+      "answer": 2,
+      "explanation": "The PSU provides electrical power to the components."
+    },
+    {
+      "type": "mcq",
+      "question": "Which component provides connections between major components?",
+      "choices": ["Motherboard", "RAM", "CPU", "Operating System"],
+      "answer": 0,
+      "explanation": "The motherboard provides connections between the major components."
+    },
+    {
+      "type": "mcq",
+      "question": "Which component temporarily holds programs and data currently in use?",
+      "choices": ["SSD/HDD", "RAM", "GPU", "PSU"],
+      "answer": 1,
+      "explanation": "RAM temporarily holds the programs and data currently in use. SSD/HDD stores them long-term."
+    },
+    {
+      "type": "tf",
+      "question": "System architecture is \"making the design work in practice.\"",
+      "answer": false,
+      "explanation": "Architecture is the design. Integration is making the design work in practice."
+    },
+    {
+      "type": "mcq",
+      "question": "\"Deciding how the CPU, memory, and I/O should communicate\" is an example of:",
+      "choices": ["System integration", "System architecture", "System testing", "System configuration"],
+      "answer": 1,
+      "explanation": "Architecture defines the structure and relationships of components. Integration implements and verifies them."
+    },
+    {
+      "type": "mcq",
+      "question": "Which benefit of system integration makes it easier to add new devices or upgrade hardware?",
+      "choices": ["Reliability", "Compatibility", "Expandability", "Efficiency"],
+      "answer": 2,
+      "explanation": "Expandability makes adding devices and upgrading easier."
+    },
+    {
+      "type": "mcq",
+      "question": "Which benefit prevents components from conflicting with one another?",
+      "choices": ["Compatibility", "Performance", "Expandability", "Reliability"],
+      "answer": 0,
+      "explanation": "Compatibility prevents components from conflicting."
+    },
+    {
+      "type": "tf",
+      "question": "A computer with powerful individual components will always perform well, even if they are improperly integrated.",
+      "answer": false,
+      "explanation": "Powerful parts may still perform poorly if they are incompatible or improperly integrated."
+    }
+  ]
+}

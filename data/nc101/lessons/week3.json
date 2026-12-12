@@ -1,0 +1,63 @@
+{
+  "title": "RJ45 Color Codes",
+  "sections": [
+    {
+      "heading": "What is an RJ45 Connector?",
+      "blocks": [
+        { "type": "p", "text": "An **RJ45 connector** is a modular, **eight-position, eight-pin** connector (also called **8P8C**) used for terminating **Cat5e or Cat6** twisted-pair cable." },
+        { "type": "p", "text": "An **RJ45 color code** (or **pinout**) is the specific arrangement of wires that dictates how the connector is terminated. You need it to make or repair Ethernet cables." },
+        { "type": "list", "title": "Pinouts for RJ45 connectors", "items": ["Straight-through (T568A or T568B)", "Crossover", "Rolled", "T1", "Loopback"] },
+        { "type": "p", "text": "**Straight-through** is the most common — used to connect your computer to your network. The others are for specialty cables." }
+      ]
+    },
+    {
+      "heading": "The Two Standards: T568A and T568B",
+      "blocks": [
+        { "type": "p", "text": "Both are recognized by **ANSI, TIA, and EIA**. An Ethernet cable has **four twisted pairs**; each pair has a solid-colored wire and a white/striped wire." },
+        { "type": "list", "items": [
+          "**T568B** — the **default** wiring scheme in the U.S. and the most widely used for patch cables. If unsure, choose T568B.",
+          "**T568A** — differs from T568B **only in the order of the green and orange pairs**."
+        ] },
+        { "type": "pinout", "title": "T568A", "pins": ["White Green", "Green", "White Orange", "Blue", "White Blue", "Orange", "White Brown", "Brown"] },
+        { "type": "pinout", "title": "T568B", "pins": ["White Orange", "Orange", "White Green", "Blue", "White Blue", "Green", "White Brown", "Brown"] },
+        { "type": "tip", "text": "Pins **4, 5, 7, 8 are the same** in both (Blue, White Blue, White Brown, Brown). Only pins **1, 2, 3, 6** swap orange ↔ green." },
+        { "type": "tip", "text": "Memory trick for T568B: **\"WO-O, WG-B, WB-G, WBr-Br\"** — White-Orange, Orange, White-Green, Blue, White-Blue, Green, White-Brown, Brown." }
+      ]
+    },
+    {
+      "heading": "Straight-Through vs. Crossover",
+      "blocks": [
+        { "type": "table", "head": ["Cable", "Wiring"], "rows": [
+          ["Straight-through", "**Same** standard on both ends (A–A or B–B)"],
+          ["Crossover", "**Different** standards on each end — T568A on one end, T568B on the other. Used to connect 568A equipment to 568B"]
+        ] }
+      ]
+    },
+    {
+      "heading": "RJ45 Color Code Tips",
+      "blocks": [
+        { "type": "table", "head": ["Tip", "Why"], "rows": [
+          ["1. Follow one wiring standard", "Pick T568A or T568B and use it consistently; same standard on both ends for straight-through"],
+          ["2. Check the wire sequence before crimping", "A single misplaced conductor = incorrectly terminated cable"],
+          ["3. Keep the twisted pairs together", "Excessive untwisting can affect signal performance"],
+          ["4. Use the correct connector", "Plug must match cable category; solid vs. stranded conductors may need different connectors"],
+          ["5. Test every custom cable", "Use an **Ethernet cable tester** to verify continuity and wire mapping — finds open wires, shorts, reversed connections"]
+        ] }
+      ]
+    },
+    {
+      "heading": "FAQs & Key Takeaways",
+      "blocks": [
+        { "type": "list", "items": [
+          "The RJ45 color code identifies the arrangement of the **eight wires** in an Ethernet cable.",
+          "Two common standards: **T568A** and **T568B**; T568B is the most common.",
+          "For a **new installation**, follow the applicable cabling standard and project requirements.",
+          "For an **existing network**, match the wiring standard **already in use**.",
+          "Straight-through = same standard both ends; A on one end + B on the other = crossover.",
+          "Keep twists close to the termination to preserve performance.",
+          "Always use a **cable tester** to verify the finished cable."
+        ] }
+      ]
+    }
+  ]
+}

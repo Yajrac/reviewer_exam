@@ -1,0 +1,58 @@
+{
+  "subjects": [
+    {
+      "id": "cselec2",
+      "code": "CSElec2",
+      "name": "Computer Hardware & System Architecture",
+      "icon": "💻",
+      "color": "#a63314",
+      "weeks": [
+        {
+          "week": 1,
+          "title": "Hardware–Software Interaction & I/O Devices",
+          "lesson": "data/cselec2/lessons/week1.json",
+          "quiz": "data/cselec2/quizzes/week1.json"
+        },
+        {
+          "week": 2,
+          "title": "System Integration",
+          "lesson": "data/cselec2/lessons/week2.json",
+          "quiz": "data/cselec2/quizzes/week2.json"
+        },
+        {
+          "week": 3,
+          "title": "Computer Memory",
+          "lesson": "data/cselec2/lessons/week3.json",
+          "quiz": "data/cselec2/quizzes/week3.json"
+        }
+      ]
+    },
+    {
+      "id": "nc101",
+      "code": "NC 101",
+      "name": "Network Fundamentals & Layouts",
+      "icon": "🌐",
+      "color": "#3d85b0",
+      "weeks": [
+        {
+          "week": 1,
+          "title": "Data Communication & Network Topology",
+          "lesson": "data/nc101/lessons/week1.json",
+          "quiz": "data/nc101/quizzes/week1.json"
+        },
+        {
+          "week": 2,
+          "title": "Network Hardware & Cabling Media",
+          "lesson": "data/nc101/lessons/week2.json",
+          "quiz": "data/nc101/quizzes/week2.json"
+        },
+        {
+          "week": 3,
+          "title": "RJ45 Color Codes",
+          "lesson": "data/nc101/lessons/week3.json",
+          "quiz": "data/nc101/quizzes/week3.json"
+        }
+      ]
+    }
+  ]
+}

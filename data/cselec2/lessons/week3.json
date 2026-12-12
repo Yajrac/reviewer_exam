@@ -1,0 +1,112 @@
+{
+  "title": "Computer Memory",
+  "sections": [
+    {
+      "heading": "Computer Memory & the Memory Hierarchy",
+      "blocks": [
+        { "type": "p", "text": "The CPU needs places to hold instructions and data while working. **Computer memory** provides these storage locations. Some memory is very fast but small; others are large but slower. These are organized into levels called the **memory hierarchy**." },
+        { "type": "tip", "text": "Memory hierarchy arranges storage according to **access speed, capacity, cost per bit, and proximity to the CPU**." },
+        { "type": "table", "head": ["Level", "Memory type", "Characteristics"], "rows": [
+          ["Level 1", "CPU Registers", "Fastest access, very small capacity, located inside the CPU"],
+          ["Level 2", "Cache Memory", "Very fast, small capacity, stores copies of frequently or recently used data"],
+          ["Level 3", "Main Memory (RAM)", "Larger capacity, holds programs and data currently in use"],
+          ["Lower levels", "Secondary Storage", "Much larger and persistent, generally slower than main memory"]
+        ] },
+        { "type": "p", "text": "Moving **up** (toward the CPU) = faster, smaller. Moving **down** = bigger capacity, lower cost per bit, but slower." }
+      ]
+    },
+    {
+      "heading": "CPU Registers",
+      "blocks": [
+        { "type": "p", "text": "**CPU registers** are very small, high-speed storage locations **inside the processor**. They hold data, addresses, instructions, and intermediate results the CPU needs immediately." },
+        { "type": "list", "title": "Why registers are important", "items": [
+          "**Immediate access** — keep frequently needed values close to the execution units",
+          "**Instruction execution** — hold operands, addresses, and results during processing",
+          "**Reduced memory access** — less need to repeatedly access slower memory"
+        ] },
+        { "type": "table", "head": ["Register", "Function"], "rows": [
+          ["Program Counter (PC)", "Holds the **address of the next instruction** to be fetched"],
+          ["Instruction Register (IR)", "Holds the instruction **currently being decoded or executed**"],
+          ["Memory Address Register (MAR)", "Holds the **address** of the memory location to be accessed"],
+          ["Memory Data Register (MDR)", "Holds **data** being transferred to or from memory"],
+          ["Accumulator (ACC)", "Stores intermediate arithmetic or logical results (in some CPU designs)"],
+          ["General-Purpose Registers", "Hold data values and temporary results used by instructions"]
+        ] },
+        { "type": "tip", "text": "MAR = **A**ddress, MDR = **D**ata. PC = the **next** instruction, IR = the **current** instruction." }
+      ]
+    },
+    {
+      "heading": "Example: Adding Two Numbers",
+      "blocks": [
+        { "type": "code", "text": "LOAD R1, 8       → R1 holds 8\nLOAD R2, 5       → R2 holds 5\nADD  R3, R1, R2  → R3 holds 13" },
+        { "type": "p", "text": "Register names and instruction formats vary by processor architecture. Registers are the CPU's **closest working storage**." }
+      ]
+    },
+    {
+      "heading": "Cache Memory",
+      "blocks": [
+        { "type": "p", "text": "**Cache memory** is a small, high-speed memory **in or near the CPU**. It stores copies of data and instructions the CPU is likely to use again soon, to reduce waiting time for main memory." },
+        { "type": "table", "head": ["Term", "Meaning"], "rows": [
+          ["Cache hit", "Requested data **is already in the cache** — CPU gets it quickly"],
+          ["Cache miss", "Requested data **is not in the cache** — fetched from a lower level (commonly main memory), and a copy may be placed in cache"],
+          ["Cache replacement", "When cache needs space, a **policy** decides which existing entry is replaced"]
+        ] },
+        { "type": "table", "head": ["Cache level", "Description"], "rows": [
+          ["L1 Cache", "Usually the **smallest and fastest**; closest to the CPU core; may be split into instruction and data caches"],
+          ["L2 Cache", "Usually **larger than L1 but slower**; may be dedicated to a core or shared"],
+          ["L3 Cache", "Often the **largest**; commonly **shared among multiple CPU cores**; slower than L1/L2"]
+        ] }
+      ]
+    },
+    {
+      "heading": "Locality: Why Cache is Effective",
+      "blocks": [
+        { "type": "table", "head": ["Type", "Meaning", "Example"], "rows": [
+          ["Temporal locality", "Recently accessed data is likely to be accessed **again soon** (time)", "A loop repeatedly uses the same counter variable"],
+          ["Spatial locality", "Data **near** a recently accessed location is likely to be accessed soon (space)", "Processing consecutive elements of an array"]
+        ] },
+        { "type": "tip", "text": "**Temporal = time** (the same data used again and again). **Spatial = space** (nearby data)." }
+      ]
+    },
+    {
+      "heading": "Main Memory (RAM)",
+      "blocks": [
+        { "type": "p", "text": "**Main memory** is the primary memory directly accessible by the CPU — usually **RAM**. When you open an app, the OS loads it from **secondary storage into RAM**." },
+        { "type": "list", "title": "Characteristics", "items": [
+          "**Working area** — holds active programs, data, and parts of the OS",
+          "**Direct CPU access** — CPU reads/writes through the memory interface",
+          "**Greater capacity** — more than registers and cache",
+          "**Volatile** — ordinary RAM loses contents when power is off"
+        ] },
+        { "type": "table", "head": ["Type", "Description"], "rows": [
+          ["DRAM (Dynamic RAM)", "Stores each bit using a **capacitor and transistor**; must be **refreshed periodically**; used as **main system memory**"],
+          ["SRAM (Static RAM)", "Uses a **flip-flop circuit**; no refreshing needed; **faster but more expensive and less dense**; used for **cache**"]
+        ] },
+        { "type": "p", "text": "**RAM ≠ secondary storage.** RAM is temporary working memory; SSD/HDD keeps files even when the computer is off. Saving a document writes it to persistent storage; while editing, it's also held in RAM." }
+      ]
+    },
+    {
+      "heading": "Comparing the Memory Levels",
+      "blocks": [
+        { "type": "table", "head": ["Level", "Location", "Speed", "Capacity", "Main purpose"], "rows": [
+          ["CPU Registers", "Inside the CPU", "Fastest", "Very small", "Hold immediate operands, addresses, instructions, results"],
+          ["Cache Memory", "In or near the CPU", "Very fast", "Small", "Keep frequently/recently used data close to the CPU"],
+          ["Main Memory (RAM)", "Connected through the memory system", "Slower than cache", "Larger", "Hold active programs and data"]
+        ] }
+      ]
+    },
+    {
+      "heading": "How the CPU Gets Data",
+      "blocks": [
+        { "type": "flow", "steps": ["Check registers", "Check cache", "Main memory access", "Use and retain"] },
+        { "type": "table", "head": ["Step", "What happens"], "rows": [
+          ["1. CPU checks registers", "If the value is already in a register, use it immediately"],
+          ["2. CPU checks cache", "If found in cache → **cache hit**, avoids main-memory access"],
+          ["3. Main memory access", "If not in cache, fetch from RAM → **cache miss**"],
+          ["4. Use and retain", "Value is processed; a copy may go to cache and stay in a register"]
+        ] },
+        { "type": "p", "text": "Simplified path: **CPU registers ↔ cache memory ↔ main memory (RAM)**. Example: opening a browser loads it from SSD/HDD into RAM; registers hold immediate values; cache keeps copies likely needed again. This balances **speed, capacity, and cost**." }
+      ]
+    }
+  ]
+}

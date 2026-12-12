@@ -1,0 +1,120 @@
+{
+  "title": "Data Communication & Network Topology",
+  "sections": [
+    {
+      "heading": "What is Data Communication?",
+      "blocks": [
+        { "type": "p", "text": "**Data communication** is the process of transferring data from one place to another or between two locations — no matter where they are geographically, what the data contains, or what format it is in." },
+        { "type": "p", "text": "Example: connecting your laptop to Wi-Fi uses a **wireless medium** to send and receive data from remote servers." },
+        { "type": "table", "head": ["Transmission type", "Direction"], "rows": [
+          ["Simplex", "Sender → receiver only (**one way**)"],
+          ["Half-duplex", "Both ways, but **not at the same time**"],
+          ["Full-duplex", "Both ways **at the same time** — e.g., Slack messaging, Zoom video, AirDrop file sharing"]
+        ] },
+        { "type": "tip", "text": "**Full-duplex** is the most common type found in computer networks." }
+      ]
+    },
+    {
+      "heading": "Types of Computer Networks",
+      "blocks": [
+        { "type": "table", "head": ["Network", "Coverage"], "rows": [
+          ["PAN — Personal Area Network", "A person's devices within a short range (Bluetooth devices, phone, smartwatch)"],
+          ["LAN — Local Area Network", "Computers and devices within a limited area such as a room, office, or building"],
+          ["CAN — Campus Area Network", "Links multiple LANs across a campus (school, college, university)"],
+          ["MAN — Metropolitan Area Network", "Connects multiple LANs across a city (branches within the same city)"],
+          ["WAN — Wide Area Network", "Connects LANs and MANs across large areas such as different cities or regions"],
+          ["GAN — Global Area Network", "Interconnects networks worldwide, across countries and continents (the Internet)"]
+        ] },
+        { "type": "tip", "text": "Smallest → largest: **P-L-C-M-W-G** (PAN, LAN, CAN, MAN, WAN, GAN)." }
+      ]
+    },
+    {
+      "heading": "5 Components of Data Communication",
+      "blocks": [
+        { "type": "table", "head": ["Component", "Meaning"], "rows": [
+          ["1. Message", "The data to be transmitted — numbers, text, photos, sound, or video"],
+          ["2. Sender", "The device that sends the message"],
+          ["3. Receiver", "The device that receives the message"],
+          ["4. Medium", "The **channel** that carries the message — twisted pair, coaxial, fiber optic, or wireless"],
+          ["5. Protocol", "The **set of rules** governing communication, followed by both sender and receiver"]
+        ] }
+      ]
+    },
+    {
+      "heading": "Functions that a Protocol Performs",
+      "blocks": [
+        { "type": "table", "head": ["Function", "What it does"], "rows": [
+          ["Data sequencing", "Breaks a long message into **packets** and numbers them to prevent loss or duplication"],
+          ["Data routing", "Defines the **most efficient route** between sender and receiver"],
+          ["Flow control", "Prevents a **fast sender from overwhelming a slower receiver** — like a traffic controller"],
+          ["Error control", "Detects errors in messages; often the receiver discards and the sender reissues the message"],
+          ["Order of transmission", "Ensures all nodes get access to the lines based on **priority** (e.g., chronological order)"]
+        ] },
+        { "type": "tip", "text": "**Data transmission** is just sending data from one point to another. It falls **under** data communication, which is broader (includes protocols and error checking)." }
+      ]
+    },
+    {
+      "heading": "Careers in Data Communication",
+      "blocks": [
+        { "type": "table", "head": ["Career", "Responsibility"], "rows": [
+          ["Data Communication Analyst", "Oversees information and network systems; researches, designs, tests, and maintains them"],
+          ["Data Communication Engineer", "Designs services such as routers and network security systems; may maintain **VPN** and **MPLS** networks"],
+          ["Network Security Engineer", "Cybersecurity professional who **protects a company's network** and devices; virus protection, finding weak points, safety protocols"]
+        ] }
+      ]
+    },
+    {
+      "heading": "What is Network Topology?",
+      "blocks": [
+        { "type": "p", "text": "**Network topology** is the physical and logical arrangement of **nodes and connections** in a network, which governs how data flows between devices. It impacts **performance, security, and scalability**." },
+        { "type": "table", "head": ["Component", "Meaning"], "rows": [
+          ["Nodes", "Points of connection that send/receive data — computers, phones, IoT devices, routers, switches, repeaters, hubs"],
+          ["Links", "The **transmission media** between nodes — wired (cables) or wireless"]
+        ] },
+        { "type": "list", "title": "Node examples", "items": [
+          "**Router** — acts as a node when connecting your computer to a WAN",
+          "**Switch** — directs data only to the specific intended device, reducing congestion",
+          "**Bridge** — connects two network segments",
+          "**Repeater** — takes in information, **cleans it of noise**, and retransmits the signal"
+        ] },
+        { "type": "list", "title": "Link examples", "items": [
+          "Coaxial and Ethernet cables — common for LANs",
+          "Twisted-pair cables — telephone lines and telecom networks",
+          "Fiber-optic cables — pulses of **light**; high-speed internet and undersea cables",
+          "Wireless — flexible and easy to install, but may be limited in speed and security"
+        ] }
+      ]
+    },
+    {
+      "heading": "Physical vs. Logical Topology",
+      "blocks": [
+        { "type": "table", "head": ["Physical Topology", "Logical Topology"], "rows": [
+          ["Placement of each component and how they are **physically connected**", "How devices **appear** to be connected and **how data flows**, regardless of physical connections"]
+        ] },
+        { "type": "p", "text": "Logical topology can differ significantly from physical topology, especially in complex networks with multiple routes." }
+      ]
+    },
+    {
+      "heading": "Types of Network Topologies",
+      "blocks": [
+        { "type": "table", "head": ["Topology", "Description", "Pros / Cons"], "rows": [
+          ["Point-to-Point", "Two nodes connected by a **single link**", "Simplest; limited use in modern networks"],
+          ["Bus", "All nodes connected to a **single cable (bus/backbone)**; data travels both directions", "Cost-effective, easy — but backbone is a **single point of failure**, less secure, more collisions"],
+          ["Ring", "Nodes in a **circle**, each with **exactly two neighbors**; data flows one direction", "Cheap, fast — but one node failure can bring down the network. **Dual-ring** adds a second ring in the opposite direction for redundancy"],
+          ["Star", "All nodes connected to a **central hub**", "Easy to troubleshoot, **popular for LANs**, scalable — but if the hub fails, the whole network fails"],
+          ["Tree", "Combines **bus and star**; hierarchical, root hub connects multiple star networks", "Easy to identify issues — but inherits weaknesses of bus and star; central hub is a single point of failure"],
+          ["Mesh", "Each node linked to multiple nodes. **Full mesh**: every node connects to every other node. **Partial mesh**: only some", "High resilience and fault tolerance — but complex and costly"],
+          ["Hybrid", "Combines elements of different topologies (e.g., star + mesh)", "Customizable — but more cabling, devices, and maintenance cost"]
+        ] },
+        { "type": "tip", "text": "A **tree** network (star + bus) is also an example of a **hybrid** topology." }
+      ]
+    },
+    {
+      "heading": "Why is Network Topology Important?",
+      "blocks": [
+        { "type": "p", "text": "Topology affects **performance, security, and management**. A good topology promotes efficient data transmission, minimizes downtime, and simplifies troubleshooting." },
+        { "type": "p", "text": "It affects **data transfer speed, bandwidth, and latency**. Example: a **star** may be faster for networks with few nodes, while a **mesh** performs better for larger, complex networks." }
+      ]
+    }
+  ]
+}

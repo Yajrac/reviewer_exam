@@ -1,0 +1,155 @@
+{
+  "title": "Week 1 Quiz — Data Communication & Network Topology",
+  "questions": [
+    {
+      "type": "mcq",
+      "question": "Data can travel both ways, but NOT simultaneously. This is:",
+      "choices": ["Simplex", "Half-duplex", "Full-duplex", "Multiplex"],
+      "answer": 1,
+      "explanation": "Half-duplex means both directions, but one at a time."
+    },
+    {
+      "type": "mcq",
+      "question": "Which type of data transmission is the most common in computer networks?",
+      "choices": ["Simplex", "Half-duplex", "Full-duplex", "Point-to-point"],
+      "answer": 2,
+      "explanation": "Full-duplex, where data travels both ways at the same time, is the most common."
+    },
+    {
+      "type": "mcq",
+      "question": "Data is sent only from the sender to the receiver. This is:",
+      "choices": ["Simplex", "Half-duplex", "Full-duplex", "Broadcast"],
+      "answer": 0,
+      "explanation": "Simplex is one way only."
+    },
+    {
+      "type": "mcq",
+      "question": "A small network connecting a person's devices within a short range (e.g., Bluetooth, smartwatch) is a:",
+      "choices": ["LAN", "PAN", "CAN", "MAN"],
+      "answer": 1,
+      "explanation": "PAN stands for Personal Area Network."
+    },
+    {
+      "type": "mcq",
+      "question": "A network that links multiple LANs across a school or university is a:",
+      "choices": ["CAN", "MAN", "WAN", "GAN"],
+      "answer": 0,
+      "explanation": "CAN stands for Campus Area Network."
+    },
+    {
+      "type": "mcq",
+      "question": "A network that connects multiple LANs across a city (e.g., branches in the same city) is a:",
+      "choices": ["WAN", "LAN", "MAN", "PAN"],
+      "answer": 2,
+      "explanation": "MAN stands for Metropolitan Area Network."
+    },
+    {
+      "type": "mcq",
+      "question": "The Internet is an example of which network type?",
+      "choices": ["WAN", "GAN", "MAN", "CAN"],
+      "answer": 1,
+      "explanation": "GAN (Global Area Network) interconnects networks worldwide. The module gives the Internet as its example."
+    },
+    {
+      "type": "id",
+      "question": "The set of rules that governs communication between computers, followed by both sender and receiver.",
+      "answer": "Protocol",
+      "accept": ["protocols", "network protocol"],
+      "explanation": "The protocol is the 5th component of data communication."
+    },
+    {
+      "type": "mcq",
+      "question": "Which component of data communication is the channel through which the message is carried (e.g., fiber optic, wireless)?",
+      "choices": ["Message", "Protocol", "Medium", "Receiver"],
+      "answer": 2,
+      "explanation": "The medium is the channel, such as twisted pair, coaxial, fiber optic, or wireless."
+    },
+    {
+      "type": "mcq",
+      "question": "Which protocol function prevents a fast sender from overwhelming a slower receiver?",
+      "choices": ["Error control", "Data routing", "Flow control", "Data sequencing"],
+      "answer": 2,
+      "explanation": "Flow control regulates the flow of data, like a traffic controller."
+    },
+    {
+      "type": "mcq",
+      "question": "Which protocol function breaks a long message into packets and numbers them?",
+      "choices": ["Data sequencing", "Order of transmission", "Data routing", "Error control"],
+      "answer": 0,
+      "explanation": "Data sequencing numbers the packets to prevent losing or duplicating them."
+    },
+    {
+      "type": "tf",
+      "question": "Data communication falls under the umbrella of data transmission.",
+      "answer": false,
+      "explanation": "It is the other way around. Data transmission falls under data communication, which is broader."
+    },
+    {
+      "type": "mcq",
+      "question": "Which career protects a company's network and its devices through virus protection and safety protocols?",
+      "choices": ["Data Communication Analyst", "Data Communication Engineer", "Network Security Engineer", "Network Administrator"],
+      "answer": 2,
+      "explanation": "The Network Security Engineer is the cybersecurity professional in charge of protecting the network."
+    },
+    {
+      "type": "id",
+      "question": "A node that takes in information, cleans it of noise, then retransmits the signal to the next node.",
+      "answer": "Repeater",
+      "accept": ["repeaters"],
+      "explanation": "A repeater cleans and retransmits the signal."
+    },
+    {
+      "type": "tf",
+      "question": "Logical topology describes how devices are physically connected.",
+      "answer": false,
+      "explanation": "That is physical topology. Logical topology describes how data flows, regardless of physical connections."
+    },
+    {
+      "type": "mcq",
+      "question": "In which topology are all nodes connected to a single cable called the backbone?",
+      "choices": ["Ring", "Star", "Bus", "Mesh"],
+      "answer": 2,
+      "explanation": "In a bus topology, if the backbone fails, the entire network goes down."
+    },
+    {
+      "type": "mcq",
+      "question": "In which topology does each node have exactly two neighbors?",
+      "choices": ["Ring", "Bus", "Tree", "Star"],
+      "answer": 0,
+      "explanation": "In a ring, nodes form a circle and data flows in one direction."
+    },
+    {
+      "type": "mcq",
+      "question": "Which topology connects all nodes to a central hub and is a popular choice for LANs?",
+      "choices": ["Mesh", "Star", "Bus", "Point-to-point"],
+      "answer": 1,
+      "explanation": "Star is easy to troubleshoot, but if the hub fails, the whole network fails."
+    },
+    {
+      "type": "mcq",
+      "question": "Which topology combines bus and star networks in a hierarchical structure?",
+      "choices": ["Hybrid ring", "Mesh", "Tree", "Point-to-point"],
+      "answer": 2,
+      "explanation": "Tree topology has a root hub connecting multiple star networks."
+    },
+    {
+      "type": "mcq",
+      "question": "In which configuration does every node connect to every other node?",
+      "choices": ["Partial mesh", "Full mesh", "Dual ring", "Star"],
+      "answer": 1,
+      "explanation": "A full mesh creates redundant paths, giving high fault tolerance at a higher cost."
+    },
+    {
+      "type": "mcq",
+      "question": "Why are dual-ring networks used?",
+      "choices": [
+        "To reduce cabling cost",
+        "To protect against failure, since the second ring is used if the first fails",
+        "To connect two different LANs",
+        "To make data flow only one way"
+      ],
+      "answer": 1,
+      "explanation": "Two concentric rings send data in opposite directions. The second ring provides redundancy."
+    }
+  ]
+}

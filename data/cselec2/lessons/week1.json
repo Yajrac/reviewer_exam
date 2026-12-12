@@ -1,0 +1,162 @@
+{
+  "title": "Hardware–Software Interaction & I/O Devices",
+  "sections": [
+    {
+      "heading": "Hardware–Software Interaction",
+      "blocks": [
+        { "type": "p", "text": "**Hardware–Software Interaction** is how software programs control, utilize, and communicate with computer hardware to perform tasks." },
+        { "type": "table", "head": ["Part", "Meaning", "Key idea"], "rows": [
+          ["Hardware", "Physical components (CPU, memory, I/O devices)", "Hardware is useless without software."],
+          ["Software", "Programs and instructions (OS, compilers, applications)", "Software cannot run independently; it must be executed by hardware."]
+        ] },
+        { "type": "tip", "text": "This interaction is enabled through **instruction sets, system software, and interfaces**." }
+      ]
+    },
+    {
+      "heading": "Layers of Hardware–Software Interaction",
+      "blocks": [
+        { "type": "p", "text": "Computer systems are organized in layers. Each layer interacts with the one **below** it. From top to bottom:" },
+        { "type": "table", "head": ["Layer (top → bottom)", "Role"], "rows": [
+          ["Application Software", "Word, Browser — uses OS services"],
+          ["System Software (OS)", "Controls hardware resources"],
+          ["Instruction Set Architecture (ISA)", "Interface between software & hardware"],
+          ["Microarchitecture", "Internal CPU design"],
+          ["Hardware (CPU, Memory, I/O)", "Executes instructions"]
+        ] },
+        { "type": "tip", "text": "Remember: **A-S-I-M-H** → Application, System software, ISA, Microarchitecture, Hardware." }
+      ]
+    },
+    {
+      "heading": "Role of the Instruction Set Architecture (ISA)",
+      "blocks": [
+        { "type": "p", "text": "ISA is a **contract between software and hardware**. It defines:" },
+        { "type": "ordered", "items": ["Machine instructions", "Registers", "Data types", "Addressing modes", "Memory access methods"] },
+        { "type": "tip", "text": "The **internal CPU design** is NOT part of the ISA — that is the **Microarchitecture**." }
+      ]
+    },
+    {
+      "heading": "Interaction through the CPU — Instruction Execution Cycle",
+      "blocks": [
+        { "type": "flow", "steps": ["Fetch instruction from memory", "Decode instruction", "Execute operation", "Store result"] }
+      ]
+    },
+    {
+      "heading": "Role of the Operating System (OS)",
+      "blocks": [
+        { "type": "p", "text": "The OS acts as a **mediator between hardware and user programs**." },
+        { "type": "list", "title": "Functions", "items": ["Process management", "Memory management", "File system", "Device management"] },
+        { "type": "flow", "steps": ["Application", "OS system call", "Device driver", "Printer hardware"] },
+        { "type": "list", "title": "OS ensures", "items": ["Hardware safety", "Resource sharing", "Efficient usage"] }
+      ]
+    },
+    {
+      "heading": "Interaction in Memory — Memory Hierarchy",
+      "blocks": [
+        { "type": "table", "head": ["Level", "Memory"], "rows": [
+          ["Level 0", "CPU Registers"],
+          ["Level 1", "Cache Memory"],
+          ["Level 2", "Main Memory (RAM)"],
+          ["Level 3", "Secondary Disk Storage"],
+          ["Level 4", "Tertiary Storage (Optical Disk)"],
+          ["Level 5", "Virtual Memory (Paging)"]
+        ] },
+        { "type": "tip", "text": "Faster memory is **closer to the CPU**, controlled jointly by hardware and software." }
+      ]
+    },
+    {
+      "heading": "Device Drivers, Compiler, and Interrupts",
+      "blocks": [
+        { "type": "list", "title": "Device drivers", "items": ["Special software that allows the OS to communicate with hardware", "Each hardware device has its own driver", "Without drivers, hardware cannot be used by software"] },
+        { "type": "list", "title": "Compiler's role", "items": ["Converts high-level language → machine code", "Optimizes code based on hardware capabilities", "Uses registers instead of memory", "Reorders instructions for pipeline efficiency"] },
+        { "type": "p", "text": "The compiler **bridges the gap between software logic and hardware efficiency**." },
+        { "type": "list", "title": "Interrupts", "items": ["Signals from **hardware to the CPU**", "Request immediate attention", "Allow efficient multitasking"] },
+        { "type": "flow", "steps": ["Hardware", "Interrupt", "OS", "Service routine", "Resume program"] },
+        { "type": "list", "title": "Benefits of hardware–software interaction", "items": ["Efficient system performance", "Hardware independence", "Better resource utilization", "Portability of software"] }
+      ]
+    },
+    {
+      "heading": "Input and Output Devices",
+      "blocks": [
+        { "type": "p", "text": "An **I/O device** is any hardware that lets a human user or another system communicate with a computer. It bridges the computer and external entities." },
+        { "type": "p", "text": "**Input devices** send signals to the computer. The receiver is the **CPU**, which sends signals to the output devices." },
+        { "type": "list", "title": "Classifications of input devices", "items": ["Keyboard devices", "Pointing devices", "Composite devices", "Game controller", "Visual devices", "Audio input devices"] }
+      ]
+    },
+    {
+      "heading": "Keyboard",
+      "blocks": [
+        { "type": "p", "text": "The **most frequent and widely used** input device. Layout is similar to a typewriter. Sizes: **84 keys or 101/102 keys**; newer ones have **104 or 108 keys**." },
+        { "type": "table", "head": ["Type of key", "Description"], "rows": [
+          ["Numeric keys", "Enter numeric data or move the cursor — usually a set of **17 keys**"],
+          ["Typing keys", "Letter keys (A–Z) and number keys (0–9)"],
+          ["Control keys", "Control the pointer and screen — 4 arrow keys, Home, End, Insert, Alt, Delete, Ctrl, Esc"],
+          ["Special keys", "Enter, Shift, Caps Lock, NumLk, Tab, Print Screen"],
+          ["Function keys", "The **12 keys F1–F12** on the topmost row"]
+        ] }
+      ]
+    },
+    {
+      "heading": "Other Input Devices",
+      "blocks": [
+        { "type": "table", "head": ["Device", "Key facts"], "rows": [
+          ["Mouse", "Most common **pointing device**; left button selects/moves, right button shows extra menus"],
+          ["Joystick", "Pointing device with spherical balls at both ends; used in **CAD** and video games"],
+          ["Track Ball", "Accessory for notebooks/laptops that works on behalf of a mouse; half-inserted ball moved with fingers"],
+          ["Light Pen", "Pen-like pointing device with a **photocell** and optical system; selects menu items or draws on screen"],
+          ["Scanner", "Works like a **photocopier**; converts paper images to digital format"],
+          ["OMR (Optical Mark Reader)", "Used in **schools** to check objective exams; reads pencil/pen marks"],
+          ["OCR (Optical Character Reader/Recognition)", "Reads **printed text** character by character into machine-readable code"],
+          ["MICR (Magnetic Ink Card Reader)", "Used in **banks** to read magnetic ink on cheques; very fast"],
+          ["Bar Code Reader", "Reads bar-coded data (light and dark lines), converts to alphanumeric value"],
+          ["Web Camera", "Records video of the scene in front of it; built-in or via USB"],
+          ["Digitizer", "Converts **analog signals to digital**; example: **Graphic Tablet**"],
+          ["Microphone", "Receives voice signals and converts them to digital form"]
+        ] }
+      ]
+    },
+    {
+      "heading": "Output Devices",
+      "blocks": [
+        { "type": "p", "text": "Output devices **show the result** after input is given to a computer (image, graphics, audio, video, etc.)." },
+        { "type": "table", "head": ["Device", "Key facts"], "rows": [
+          ["Monitor", "Also called **Visual Display Unit (VDU)**; the computer's primary output device; images made of **pixels**"],
+          ["CRT Monitor", "Cathode-Ray Tube — the smaller the pixels, the higher the image quality/resolution"],
+          ["Flat-Panel Display", "Less volume, weight, and power than CRT; can be hung on a wall or worn on the wrist"],
+          ["Television", "Shows video and audio; plasma displays replaced CRT screens"],
+          ["Speakers", "Produce sound after a command from the computer; now also wireless (Bluetooth)"],
+          ["Projector", "Optical device that displays images on a big screen (theatres, auditoriums)"],
+          ["Plotter", "Makes exact graphics/designs; **requires a graphic card**"],
+          ["Braille Reader", "Lets blind or low-vision users read data by running their fingers over it"],
+          ["Video Card", "Fitted into the motherboard; improves digital content on output devices"],
+          ["GPS", "Uses **satellite technology** to track location (latitude/longitude)"],
+          ["Headphones", "Like speakers but for a single person; also called headsets"]
+        ] }
+      ]
+    },
+    {
+      "heading": "Printers",
+      "blocks": [
+        { "type": "table", "head": ["Type", "Details"], "rows": [
+          ["Impact Printer", "Characters are printed on a ribbon pressed against paper. Very low consumable cost, quite noisy, good for large-scale printing, **physical contact** with paper"],
+          ["→ Character Printer", "Prints **one character at a time**: **Dot Matrix** and **Daisy Wheel**"],
+          ["→ Line Printer", "Prints **one line at a time**: **Drum** and **Chain** printers"],
+          ["Non-Impact Printer", "No ribbon; prints a full page at a time, so also called **Page Printers**. Faster, quiet, excellent quality, many typefaces"],
+          ["→ Laser Printer", "Uses laser light to produce dots that form characters"],
+          ["→ Inkjet Printer", "Uses **spray technology**; high quality, can print in color"]
+        ] },
+        { "type": "tip", "text": "Impact = uses a **ribbon** and is noisy. Non-impact = no ribbon, a **page printer**." }
+      ]
+    },
+    {
+      "heading": "Input-Output (Hybrid) Devices",
+      "blocks": [
+        { "type": "p", "text": "Hybrid devices act as **both input and output**. Commonly used for data storage, communication, and seamless interaction." },
+        { "type": "table", "head": ["Device", "Why it's both"], "rows": [
+          ["Touchscreen", "Displays information (output) and accepts touch (input). Used in smartphones, tablets, ATMs, kiosks"],
+          ["External Hard Drive", "Saves files (output) and lets you access them later (input); connects via USB or Thunderbolt"],
+          ["USB Flash Drive", "Copying files onto it = output; reading files from it = input. Used to transfer files, create bootable OS, emergency backup"]
+        ] }
+      ]
+    }
+  ]
+}

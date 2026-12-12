@@ -1,0 +1,96 @@
+{
+  "title": "System Integration",
+  "sections": [
+    {
+      "heading": "What is System Integration?",
+      "blocks": [
+        { "type": "p", "text": "**System integration** is the process of connecting different computer hardware components and system software so they work together as **one complete, functional computer system**." },
+        { "type": "p", "text": "Think of a computer as a **team**: each component has its own job, but the computer only works properly when all components communicate and cooperate." },
+        { "type": "tip", "text": "Simple definition: System integration is the process of **combining individual hardware and software components into one working computer system**." }
+      ]
+    },
+    {
+      "heading": "Major Components Involved",
+      "blocks": [
+        { "type": "table", "head": ["Component", "Function in the integrated system"], "rows": [
+          ["CPU (Central Processing Unit)", "Executes instructions and processes data"],
+          ["RAM (Random Access Memory)", "Temporarily holds programs and data currently in use"],
+          ["Motherboard", "Provides connections between major components"],
+          ["SSD/HDD", "Stores programs, files, and the operating system"],
+          ["GPU (Graphics Processing Unit)", "Processes graphics and visual information"],
+          ["Power Supply (PSU)", "Provides electrical power to components"],
+          ["I/O devices", "Allow input and output, such as keyboard, mouse, and monitor"],
+          ["Operating System (OS)", "Manages hardware resources and software execution"]
+        ] }
+      ]
+    },
+    {
+      "heading": "How Do Components Communicate?",
+      "blocks": [
+        { "type": "p", "text": "Through **system interconnections** such as buses, ports, and interfaces. A **bus** is a communication pathway that transfers information between computer components." },
+        { "type": "table", "head": ["Bus", "What it carries"], "rows": [
+          ["Data bus", "The **actual data**"],
+          ["Address bus", "Identifies the **location** where data should be read or written"],
+          ["Control bus", "**Control and timing** signals"]
+        ] },
+        { "type": "tip", "text": "Data = **what** is sent, Address = **where** it goes, Control = **when/how** it moves." }
+      ]
+    },
+    {
+      "heading": "How System Integration Works (5 Steps)",
+      "blocks": [
+        { "type": "flow", "steps": ["Planning", "Component selection", "Installation & connection", "Configuration", "Testing"] },
+        { "type": "table", "head": ["Step", "What happens"], "rows": [
+          ["1. Planning", "Identify the **purpose** of the system (gaming, office work, server)"],
+          ["2. Component selection", "Choose **compatible** hardware — e.g., the CPU must be supported by the motherboard's **socket and chipset**"],
+          ["3. Installation and connection", "Install CPU, RAM, storage, GPU, etc., then connect **power and data cables**"],
+          ["4. Configuration", "Set up **BIOS/UEFI**, install the OS, configure **device drivers**"],
+          ["5. Testing", "Check if the system **boots correctly, detects all components**, and performs reliably"]
+        ] }
+      ]
+    },
+    {
+      "heading": "Example: Integrating a Desktop for Schoolwork",
+      "blocks": [
+        { "type": "ordered", "items": [
+          "Install a compatible CPU into the motherboard",
+          "Install RAM into the memory slots",
+          "Connect an SSD to the appropriate interface",
+          "Connect the power supply to the motherboard and components",
+          "Connect the monitor, keyboard, and mouse",
+          "Install the operating system and necessary drivers"
+        ] },
+        { "type": "p", "text": "On power-on, the **motherboard and firmware initialize the hardware**, the OS loads, the CPU executes instructions, RAM holds active programs, and storage provides files." }
+      ]
+    },
+    {
+      "heading": "System Integration vs. System Architecture",
+      "blocks": [
+        { "type": "table", "head": ["System Architecture", "System Integration"], "rows": [
+          ["Describes how a system is **designed and organized**", "Describes how components are **connected and made to work together**"],
+          ["Defines the structure and relationships of components", "Implements and verifies those relationships"],
+          ["Example: deciding how CPU, memory, and I/O should communicate", "Example: connecting the CPU, RAM, and storage and testing their compatibility"]
+        ] },
+        { "type": "tip", "text": "**Architecture is the design. Integration is making the design work in practice.**" }
+      ]
+    },
+    {
+      "heading": "Why is System Integration Important?",
+      "blocks": [
+        { "type": "table", "head": ["Benefit", "Meaning"], "rows": [
+          ["Compatibility", "Prevents components from conflicting with one another"],
+          ["Performance", "Helps components communicate efficiently"],
+          ["Reliability", "Reduces errors and hardware problems"],
+          ["Efficiency", "Allows resources such as memory and processing power to be used properly"],
+          ["Expandability", "Makes it easier to add new devices or upgrade hardware"]
+        ] },
+        { "type": "p", "text": "A computer with powerful parts may still **perform poorly** if those parts are incompatible or improperly integrated." },
+        { "type": "list", "title": "Remember these three points", "items": [
+          "System integration combines hardware and software into a functioning system.",
+          "The motherboard, buses, and interfaces provide important communication pathways.",
+          "Compatibility, configuration, and testing are essential for successful integration."
+        ] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "title": "Network Hardware & Cabling Media",
+  "sections": [
+    {
+      "heading": "Network Components",
+      "blocks": [
+        { "type": "p", "text": "A **computer network** is a group of computers and other devices connected to share information, resources, and services." },
+        { "type": "p", "text": "**Network components** are the hardware and software elements that make communication between devices possible." }
+      ]
+    },
+    {
+      "heading": "Major Network Components",
+      "blocks": [
+        { "type": "table", "head": ["Component", "Function", "Example"], "rows": [
+          ["Router", "Connects **different networks** and forwards data packets toward their destination", "Home Wi-Fi router connecting your local network to the internet"],
+          ["Switch", "Connects multiple devices **within the same LAN**", "Connecting several computers in a computer laboratory"],
+          ["NIC (Network Interface Card)", "Allows a computer or device to **connect to a network**; wired Ethernet or wireless Wi-Fi", "Network card in a desktop"],
+          ["Server", "Provides services or resources to other computers called **clients**", "File server, web server, email server"],
+          ["End Devices", "Devices that **send or receive** network data", "Laptop, desktop, smartphone, printer, server"]
+        ] },
+        { "type": "tip", "text": "**Router** = between different networks. **Switch** = inside one LAN." }
+      ]
+    },
+    {
+      "heading": "Transmission Media",
+      "blocks": [
+        { "type": "p", "text": "Transmission media **carry data** from one device to another." },
+        { "type": "table", "head": ["Type", "Description"], "rows": [
+          ["Twisted-pair cable", "Commonly used for **Ethernet**"],
+          ["Fiber-optic cable", "Transmits data using **light**"],
+          ["Wireless media", "Uses **radio waves**, such as Wi-Fi"]
+        ] }
+      ]
+    },
+    {
+      "heading": "Other Important Network Components",
+      "blocks": [
+        { "type": "table", "head": ["Component", "Function"], "rows": [
+          ["Modem", "Connects a network to an **Internet Service Provider (ISP)** by converting signals as required"],
+          ["Firewall", "**Monitors and filters** network traffic according to security rules"],
+          ["Hub", "Connects devices and **broadcasts incoming data to all its ports**"],
+          ["Wireless Access Point", "Allows **wireless devices** to connect to a network"],
+          ["Network Protocol", "Provides **rules** for communication between devices"]
+        ] },
+        { "type": "tip", "text": "**Hub** = sends to every port. **Switch** = sends only to the intended device." }
+      ]
+    },
+    {
+      "heading": "How Network Components Work Together",
+      "blocks": [
+        { "type": "p", "text": "Example: sending a message from a computer connected to the internet." },
+        { "type": "flow", "steps": ["Computer creates data", "NIC sends data", "Switch forwards (local)", "Router forwards to another network", "Server receives & processes", "Response travels back"] }
+      ]
+    },
+    {
+      "heading": "Why are Network Components Important?",
+      "blocks": [
+        { "type": "list", "items": [
+          "Enable communication between devices",
+          "Allow sharing of files, printers, and internet access",
+          "Improve network organization and performance",
+          "Help protect data through security devices",
+          "Support communication in homes, schools, businesses, and organizations"
+        ] }
+      ]
+    }
+  ]
+}

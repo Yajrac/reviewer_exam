@@ -1,0 +1,120 @@
+{
+  "title": "Week 2 Quiz — Network Hardware & Cabling Media",
+  "questions": [
+    {
+      "type": "mcq",
+      "question": "Which device connects different networks and forwards data packets toward their destination?",
+      "choices": ["Switch", "Hub", "Router", "NIC"],
+      "answer": 2,
+      "explanation": "A router connects different networks. For example, a home router connects your LAN to the internet."
+    },
+    {
+      "type": "mcq",
+      "question": "Which device connects multiple devices within the same LAN, such as computers in a laboratory?",
+      "choices": ["Router", "Switch", "Modem", "Firewall"],
+      "answer": 1,
+      "explanation": "A switch connects devices within the same LAN."
+    },
+    {
+      "type": "id",
+      "question": "A hardware component that allows a computer or device to connect to a network (wired Ethernet or wireless Wi-Fi).",
+      "answer": "Network Interface Card",
+      "accept": ["nic", "network interface card (nic)", "network card"],
+      "explanation": "The NIC is the Network Interface Card."
+    },
+    {
+      "type": "mcq",
+      "question": "Which transmission medium transmits data using light?",
+      "choices": ["Twisted-pair cable", "Fiber-optic cable", "Wireless media", "Coaxial cable"],
+      "answer": 1,
+      "explanation": "Fiber-optic cable uses light."
+    },
+    {
+      "type": "mcq",
+      "question": "Twisted-pair cable is commonly used for:",
+      "choices": ["Ethernet", "Satellite links", "Bluetooth", "Undersea cables only"],
+      "answer": 0,
+      "explanation": "Twisted-pair cable is commonly used for Ethernet."
+    },
+    {
+      "type": "mcq",
+      "question": "Wireless media such as Wi-Fi uses:",
+      "choices": ["Light pulses", "Electrical current through copper", "Radio waves", "Magnetic ink"],
+      "answer": 2,
+      "explanation": "Wireless media uses radio waves."
+    },
+    {
+      "type": "mcq",
+      "question": "Which component provides services or resources to other computers?",
+      "choices": ["Server", "End device", "Hub", "Access point"],
+      "answer": 0,
+      "explanation": "Servers, such as file, web, and email servers, serve clients."
+    },
+    {
+      "type": "id",
+      "question": "The computers that receive services or resources from a server are called ________.",
+      "answer": "Clients",
+      "accept": ["client"],
+      "explanation": "A server provides services to clients."
+    },
+    {
+      "type": "mcq",
+      "question": "Which device connects devices and broadcasts incoming data to ALL its ports?",
+      "choices": ["Switch", "Router", "Hub", "Modem"],
+      "answer": 2,
+      "explanation": "A hub broadcasts to all ports. A switch sends only to the intended device."
+    },
+    {
+      "type": "mcq",
+      "question": "Which component monitors and filters network traffic according to security rules?",
+      "choices": ["Firewall", "Modem", "Wireless Access Point", "Router"],
+      "answer": 0,
+      "explanation": "The firewall is the security device that filters traffic."
+    },
+    {
+      "type": "mcq",
+      "question": "Which component connects a network to an Internet Service Provider (ISP) by converting signals?",
+      "choices": ["Hub", "Modem", "Switch", "NIC"],
+      "answer": 1,
+      "explanation": "The modem connects you to the ISP and converts signals as required."
+    },
+    {
+      "type": "mcq",
+      "question": "Which component allows wireless devices to connect to a network?",
+      "choices": ["Wireless Access Point", "Hub", "Firewall", "Server"],
+      "answer": 0,
+      "explanation": "The Wireless Access Point (WAP) lets wireless devices join the network."
+    },
+    {
+      "type": "tf",
+      "question": "A printer is considered an end device.",
+      "answer": true,
+      "explanation": "End devices send or receive data: laptops, desktops, smartphones, printers, and servers."
+    },
+    {
+      "type": "tf",
+      "question": "A hub sends incoming data only to the specific device it is intended for.",
+      "answer": false,
+      "explanation": "That describes a switch. A hub broadcasts to all its ports."
+    },
+    {
+      "type": "mcq",
+      "question": "When sending a message to the internet, what happens right after the NIC sends the data?",
+      "choices": [
+        "The router forwards packets toward another network",
+        "The switch forwards data within the local network",
+        "The destination server processes the request",
+        "The response travels back"
+      ],
+      "answer": 1,
+      "explanation": "The order is: computer, NIC, switch (local), router, server, response."
+    },
+    {
+      "type": "id",
+      "question": "In the component table, what provides the rules for communication between devices?",
+      "answer": "Network Protocol",
+      "accept": ["protocol", "protocols", "network protocols"],
+      "explanation": "A network protocol provides the rules for communication."
+    }
+  ]
+}

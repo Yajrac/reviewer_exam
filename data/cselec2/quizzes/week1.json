@@ -1,0 +1,133 @@
+{
+  "title": "Week 1 Quiz — Hardware–Software Interaction & I/O Devices",
+  "questions": [
+    {
+      "type": "mcq",
+      "question": "Which layer serves as the interface, or \"contract,\" between software and hardware?",
+      "choices": ["Microarchitecture", "Instruction Set Architecture (ISA)", "System Software (OS)", "Application Software"],
+      "answer": 1,
+      "explanation": "The ISA is the contract between software and hardware. It defines instructions, registers, data types, addressing modes, and memory access methods."
+    },
+    {
+      "type": "mcq",
+      "question": "What is the correct order of the instruction execution cycle?",
+      "choices": ["Fetch → Decode → Execute → Store", "Decode → Fetch → Execute → Store", "Fetch → Execute → Decode → Store", "Execute → Fetch → Decode → Store"],
+      "answer": 0,
+      "explanation": "The CPU fetches the instruction from memory, decodes it, executes the operation, then stores the result."
+    },
+    {
+      "type": "tf",
+      "question": "Hardware is useless without software.",
+      "answer": true,
+      "explanation": "The module says hardware is useless without software, and software cannot run without hardware."
+    },
+    {
+      "type": "mcq",
+      "question": "Which of the following is NOT defined by the ISA?",
+      "choices": ["Registers", "Addressing modes", "Internal CPU design", "Data types"],
+      "answer": 2,
+      "explanation": "Internal CPU design is the Microarchitecture layer, not the ISA."
+    },
+    {
+      "type": "id",
+      "question": "Special software that allows the OS to communicate with hardware. Each hardware device has its own.",
+      "answer": "Device driver",
+      "accept": ["device drivers", "driver", "drivers"],
+      "explanation": "Without device drivers, hardware cannot be used by software."
+    },
+    {
+      "type": "mcq",
+      "question": "Which shows the correct flow when an interrupt happens?",
+      "choices": [
+        "Hardware → Interrupt → OS → Service routine → Resume program",
+        "OS → Hardware → Interrupt → Resume program → Service routine",
+        "Interrupt → Hardware → Service routine → OS → Resume program",
+        "Hardware → OS → Interrupt → Resume program → Service routine"
+      ],
+      "answer": 0,
+      "explanation": "Hardware raises an interrupt, the OS handles it with a service routine, then the program resumes. This allows efficient multitasking."
+    },
+    {
+      "type": "tf",
+      "question": "Interrupts are signals from software to the hardware.",
+      "answer": false,
+      "explanation": "Interrupts are signals from hardware to the CPU that request immediate attention."
+    },
+    {
+      "type": "mcq",
+      "question": "What does the compiler do in hardware–software interaction?",
+      "choices": ["Converts machine code into high-level language", "Converts high-level language into machine code", "Manages memory and processes", "Lets the OS talk to the printer"],
+      "answer": 1,
+      "explanation": "The compiler converts high-level code to machine code and optimizes it for the hardware. It bridges software logic and hardware efficiency."
+    },
+    {
+      "type": "mcq",
+      "question": "Which device is generally used in schools to check answers to objective exams?",
+      "choices": ["OCR", "MICR", "OMR", "Bar Code Reader"],
+      "answer": 2,
+      "explanation": "The Optical Mark Reader (OMR) recognizes pencil and pen marks on answer sheets."
+    },
+    {
+      "type": "mcq",
+      "question": "Which device is used in banks to read cheques?",
+      "choices": ["MICR", "OMR", "Digitizer", "Light Pen"],
+      "answer": 0,
+      "explanation": "The Magnetic Ink Card Reader (MICR) reads the magnetic ink on cheques very quickly."
+    },
+    {
+      "type": "id",
+      "question": "How many function keys (F1 onwards) are on the topmost row of the keyboard?",
+      "answer": "12",
+      "accept": ["twelve", "12 keys", "f1 to f12", "f1-f12"],
+      "explanation": "The function keys are F1 to F12, so there are 12."
+    },
+    {
+      "type": "tf",
+      "question": "The numeric keys of a keyboard usually consist of a set of 17 keys.",
+      "answer": true,
+      "explanation": "The numeric keys are used to enter numbers or move the cursor, and they usually consist of 17 keys."
+    },
+    {
+      "type": "mcq",
+      "question": "Which type of printer is also known as a \"Page Printer\"?",
+      "choices": ["Impact printer", "Character printer", "Line printer", "Non-impact printer"],
+      "answer": 3,
+      "explanation": "Non-impact printers print a full page at a time, so they are also called Page Printers."
+    },
+    {
+      "type": "mcq",
+      "question": "Dot Matrix and Daisy Wheel are two types of:",
+      "choices": ["Line printers", "Character printers", "Laser printers", "Inkjet printers"],
+      "answer": 1,
+      "explanation": "Character printers print one character at a time. Their two types are Dot Matrix and Daisy Wheel."
+    },
+    {
+      "type": "mcq",
+      "question": "Drum and Chain printers are two types of:",
+      "choices": ["Line printers", "Character printers", "Non-impact printers", "Plotters"],
+      "answer": 0,
+      "explanation": "Line printers print one line at a time. Their two types are Drum and Chain."
+    },
+    {
+      "type": "mcq",
+      "question": "Which of these is a hybrid (input-output) device?",
+      "choices": ["Scanner", "Plotter", "Touchscreen", "Microphone"],
+      "answer": 2,
+      "explanation": "A touchscreen displays information (output) and accepts touch (input)."
+    },
+    {
+      "type": "id",
+      "question": "A device that converts analog signals to digital signals. A Graphic Tablet is an example.",
+      "answer": "Digitizer",
+      "accept": [],
+      "explanation": "A digitizer converts signals into numeric values. A graphic tablet is an example."
+    },
+    {
+      "type": "id",
+      "question": "Monitors are also known as ________. (Give the full term.)",
+      "answer": "Visual Display Unit",
+      "accept": ["visual display units", "vdu", "vdus"],
+      "explanation": "Monitors are also called Visual Display Units (VDUs), the computer's primary output device."
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "title": "Week 3 Quiz — Computer Memory",
+  "questions": [
+    {
+      "type": "mcq",
+      "question": "Which is the fastest memory in the memory hierarchy?",
+      "choices": ["Cache memory", "Main memory (RAM)", "CPU registers", "Secondary storage"],
+      "answer": 2,
+      "explanation": "CPU registers are inside the CPU and have the fastest access, but very small capacity."
+    },
+    {
+      "type": "mcq",
+      "question": "Moving downward in the memory hierarchy (away from the CPU) generally means:",
+      "choices": [
+        "Faster access and smaller capacity",
+        "Greater capacity, lower cost per bit, slower access",
+        "Higher cost per bit and faster access",
+        "Smaller capacity and slower access"
+      ],
+      "answer": 1,
+      "explanation": "Going down means bigger and cheaper per bit, but slower. Going up means faster and smaller."
+    },
+    {
+      "type": "mcq",
+      "question": "The Program Counter (PC) holds:",
+      "choices": ["The instruction currently being executed", "The address of the next instruction to be fetched", "Data transferred to or from memory", "Intermediate arithmetic results"],
+      "answer": 1,
+      "explanation": "The PC holds the address of the next instruction to be fetched."
+    },
+    {
+      "type": "mcq",
+      "question": "Which register holds the instruction currently being decoded or executed?",
+      "choices": ["Instruction Register (IR)", "Program Counter (PC)", "Accumulator (ACC)", "Memory Data Register (MDR)"],
+      "answer": 0,
+      "explanation": "The IR holds the current instruction."
+    },
+    {
+      "type": "id",
+      "question": "The register that holds the ADDRESS of the memory location to be accessed. (Give the abbreviation or full name.)",
+      "answer": "MAR",
+      "accept": ["memory address register"],
+      "explanation": "The Memory Address Register (MAR) holds the address."
+    },
+    {
+      "type": "id",
+      "question": "The register that holds DATA being transferred to or from memory. (Give the abbreviation or full name.)",
+      "answer": "MDR",
+      "accept": ["memory data register"],
+      "explanation": "The Memory Data Register (MDR) holds the data."
+    },
+    {
+      "type": "mcq",
+      "question": "Given: LOAD R1, 8 / LOAD R2, 5 / ADD R3, R1, R2. What does R3 hold?",
+      "choices": ["8", "5", "13", "3"],
+      "answer": 2,
+      "explanation": "R3 = R1 + R2 = 8 + 5 = 13."
+    },
+    {
+      "type": "mcq",
+      "question": "What is a cache hit?",
+      "choices": [
+        "The requested data is not in the cache",
+        "The requested data is already in the cache",
+        "The cache is full and an entry is replaced",
+        "The CPU fetches data from secondary storage"
+      ],
+      "answer": 1,
+      "explanation": "A cache hit means the data is already in the cache, so the CPU gets it quickly."
+    },
+    {
+      "type": "tf",
+      "question": "On a cache miss, the data is obtained from a lower level, commonly main memory, and a copy may be placed in the cache.",
+      "answer": true,
+      "explanation": "That is the module's definition of a cache miss."
+    },
+    {
+      "type": "id",
+      "question": "When the cache needs space, a policy determines which existing entry may be replaced. This is called ________.",
+      "answer": "Cache replacement",
+      "accept": ["replacement", "cache replacement policy", "replacement policy"],
+      "explanation": "Cache replacement decides which entry to remove when the cache needs space."
+    },
+    {
+      "type": "mcq",
+      "question": "Which cache level is usually the smallest and fastest, closest to the CPU core?",
+      "choices": ["L1", "L2", "L3", "RAM"],
+      "answer": 0,
+      "explanation": "L1 is the smallest and fastest. It may be split into instruction and data caches."
+    },
+    {
+      "type": "mcq",
+      "question": "Which cache level is commonly shared among multiple CPU cores?",
+      "choices": ["L1", "L2", "L3", "Registers"],
+      "answer": 2,
+      "explanation": "L3 is often the largest and is commonly shared among cores."
+    },
+    {
+      "type": "mcq",
+      "question": "A loop repeatedly uses the same counter variable. This is an example of:",
+      "choices": ["Spatial locality", "Temporal locality", "Cache replacement", "Cache miss"],
+      "answer": 1,
+      "explanation": "Temporal locality is about time: recently used data is used again soon."
+    },
+    {
+      "type": "mcq",
+      "question": "A program processes consecutive elements of an array. This is an example of:",
+      "choices": ["Temporal locality", "Spatial locality", "Volatility", "Refreshing"],
+      "answer": 1,
+      "explanation": "Spatial locality is about space: data near a recently accessed location is used soon."
+    },
+    {
+      "type": "mcq",
+      "question": "DRAM stores each bit using:",
+      "choices": ["A flip-flop circuit", "A capacitor and transistor arrangement", "Magnetic ink", "Light pulses"],
+      "answer": 1,
+      "explanation": "DRAM uses a capacitor and transistor, so it must be refreshed periodically. SRAM uses flip-flops."
+    },
+    {
+      "type": "mcq",
+      "question": "Which type of RAM is faster, does not need refreshing, and is commonly used for cache?",
+      "choices": ["DRAM", "SRAM", "SSD", "Virtual memory"],
+      "answer": 1,
+      "explanation": "SRAM is faster but more expensive and less dense. It is used for cache."
+    },
+    {
+      "type": "tf",
+      "question": "Ordinary RAM keeps its contents even when the power is turned off.",
+      "answer": false,
+      "explanation": "RAM is volatile. It loses its contents when the power is off. SSD/HDD keep data."
+    },
+    {
+      "type": "mcq",
+      "question": "When a user opens an application, the operating system loads it from:",
+      "choices": ["RAM into secondary storage", "Secondary storage into RAM", "Cache into registers", "Registers into cache"],
+      "answer": 1,
+      "explanation": "Programs are loaded from secondary storage (SSD/HDD) into RAM before the CPU works with them."
+    }
+  ]
+}
