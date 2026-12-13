@@ -113,11 +113,11 @@ async function viewHome() {
         </div>
         <div class="progress-pct">${overallPct}%</div>
       </div>
-      ${progressBar(passed, total)}
+      <div style="--grad: linear-gradient(90deg, ${[...subjects, ...subjects].slice(0, Math.max(2, subjects.length)).map((s) => s.color || "var(--primary)").join(", ")})">${progressBar(passed, total)}</div>
       <p class="muted small">${
         passed === total
           ? "Everything passed. You’re ready for the prelims! 🎓"
-          : "Pass every weekly quiz and both mock exams (75%+) to reach 100%."
+          : "Pass every weekly quiz and every mock exam (75%+) to reach 100%."
       }</p>
     </div>
 
@@ -277,7 +277,7 @@ async function viewMock(subject) {
     <div class="eyebrow">${escapeHtml(subject.code)} · Mock Exam</div>
     <h1>${escapeHtml(subject.name)} — Mock Exam</h1>
     <div class="card">
-      <p><strong>${questions.length} questions</strong> from Week 1 to Week ${subject.weeks.length}, shuffled.</p>
+      <p><strong>${questions.length} questions</strong> from ${subject.weeks.length === 1 ? `Week ${subject.weeks[0].week}` : `Week ${subject.weeks[0].week} to Week ${subject.weeks[subject.weeks.length - 1].week}`}, shuffled.</p>
       <p><strong>⏱ Time limit: ${Math.round(timeLimit / 60)} minutes</strong> (${MOCK_SECONDS_PER_QUESTION} seconds per question). The timer starts when you press Start.</p>
       <p class="muted">Just like a real exam, you get no feedback while answering. If time runs out, the exam ends and unanswered questions count as wrong. Your score and a full review appear at the end.</p>
       <div class="actions"><button class="btn" id="startMock">Start Mock Exam</button></div>

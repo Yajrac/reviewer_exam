@@ -356,7 +356,8 @@ a.icon-btn { display: grid; place-items: center; }
 }
 
 .progress-card .meter { height: 14px; margin: 12px 0 8px; }
-.progress-card .meter-fill { background: linear-gradient(90deg, #a63314, #3d85b0); }
+/* Gradient of every subject color, set from app.js as --grad. */
+.progress-card .meter-fill { background: var(--grad, var(--primary)); }
 .progress-card h2 { margin: 0; }
 .progress-card p { margin: 0; }
 .progress-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; }

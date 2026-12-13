@@ -1,0 +1,166 @@
+{
+  "title": "Intelligent Agents and Their Environments",
+  "sections": [
+    {
+      "heading": "What is an Intelligent Agent?",
+      "blocks": [
+        { "type": "p", "text": "An **Intelligent Agent** is a system or program that **observes its surroundings, receives information, makes decisions, and performs actions** to achieve a specific goal." },
+        { "type": "p", "text": "It can operate **independently or with limited human assistance**, depending on how it is designed." },
+        { "type": "tip", "text": "In simple terms: an intelligent agent **observes** what is happening, **decides** what to do, and **acts** based on the available information." },
+        { "type": "table", "head": ["Example", "What it does"], "rows": [
+          ["Robot Vacuum Cleaner", "Detects obstacles, identifies areas that need cleaning, and moves around a room to clean the floor"],
+          ["Virtual Assistant", "Receives voice commands, processes the user's request, and responds or performs an action"],
+          ["Self-Driving Vehicle", "Observes road conditions, detects nearby objects, and makes driving decisions"],
+          ["Chess AI", "Analyzes the board, evaluates possible moves, and selects a move to win the game"]
+        ] }
+      ]
+    },
+    {
+      "heading": "Agent vs. Environment",
+      "blocks": [
+        { "type": "p", "text": "An **agent** is the entity that **makes decisions and performs actions**. The **environment** is **everything around the agent** that it interacts with." },
+        { "type": "table", "head": ["Agent (robot vacuum)", "Environment (the room)"], "rows": [
+          ["Robot vacuum cleaner", "The room"],
+          ["Detects dirt", "Floor condition"],
+          ["Detects obstacles", "Furniture and walls"],
+          ["Moves and cleans", "Available cleaning area"]
+        ] },
+        { "type": "p", "text": "The robot vacuum is the **agent** because it performs actions. The room is its **environment** because it contains the objects and conditions that affect its decisions." }
+      ]
+    },
+    {
+      "heading": "Sensors and Actuators",
+      "blocks": [
+        { "type": "p", "text": "An intelligent agent follows a **continuous interaction between observation and action**." },
+        { "type": "flow", "steps": ["Environment", "Sensors (perceive)", "Agent decides", "Actuators (act)", "Environment changes"] },
+        { "type": "table", "head": ["Sensors", "Actuators"], "rows": [
+          ["Collect information from the environment", "Allow the agent to perform actions"],
+          ["**Receive** information", "**Perform** actions"],
+          ["**Observe** the environment", "**Affect** the environment"],
+          ["Camera, microphone, temperature sensor, motion detector, GPS receiver", "Motors, robotic arms, speakers, mechanical wheels, electronic switches"]
+        ] },
+        { "type": "tip", "text": "**Sensors are used to perceive, while actuators are used to act.**" }
+      ]
+    },
+    {
+      "heading": "Agent Function and Agent Program",
+      "blocks": [
+        { "type": "p", "text": "An **Agent Function** describes **how an agent selects an action** based on the information it receives. It connects what the agent observes with what it decides to do." },
+        { "type": "table", "head": ["Observation", "Selected action"], "rows": [
+          ["Dirt detected", "Start cleaning"],
+          ["Obstacle detected", "Change direction"],
+          ["Battery is low", "Return to charging station"],
+          ["Room is clean", "Stop cleaning"]
+        ] },
+        { "type": "p", "text": "The agent function determines which action is appropriate for a particular observation or **sequence of observations**." },
+        { "type": "p", "text": "An **Agent Program** is the **actual software or instructions that implement the agent function**. It contains the logic that lets the system process information and select an action." },
+        { "type": "tip", "text": "Agent **Function** = the rule (\"what to do when…\"). Agent **Program** = the actual code that carries out that rule." }
+      ]
+    },
+    {
+      "heading": "Rational Agent",
+      "blocks": [
+        { "type": "p", "text": "A **Rational Agent** selects the **most appropriate action based on the information available** to achieve its expected goal or performance measure." },
+        { "type": "p", "text": "Being rational does **not** mean always making the perfect decision. It means choosing an action that is **reasonable** based on what it knows and the resources available." },
+        { "type": "table", "head": ["Delivery robot route", "Details"], "rows": [
+          ["Route A", "Shorter but has **heavy traffic**"],
+          ["Route B", "Longer but has **less traffic**"]
+        ] },
+        { "type": "p", "text": "A rational agent may choose **Route B** because it expects to complete the delivery **faster** despite the longer distance." }
+      ]
+    },
+    {
+      "heading": "Rationality vs. Omniscience",
+      "blocks": [
+        { "type": "table", "head": ["Rationality", "Omniscience"], "rows": [
+          ["Makes the best possible decision using **available** information", "Has **complete knowledge** of everything"],
+          ["Works with **limited** information", "Knows **all possible outcomes**"],
+          ["**Can still make mistakes**", "Would know the actual outcome of every action"]
+        ] },
+        { "type": "p", "text": "Intelligent agents are designed to make **reasonable decisions, not to know everything**. A self-driving vehicle cannot predict every unexpected event, but it can use available information to make the safest reasonable decision." }
+      ]
+    },
+    {
+      "heading": "Performance Measure",
+      "blocks": [
+        { "type": "p", "text": "A **Performance Measure** is the **standard used to evaluate how successfully** an intelligent agent achieves its objective." },
+        { "type": "list", "title": "A robot vacuum can be evaluated using:", "items": [
+          "Amount of dirt removed",
+          "Time required to clean",
+          "Number of collisions with objects",
+          "Battery consumption",
+          "Percentage of the room successfully cleaned"
+        ] },
+        { "type": "p", "text": "A good performance measure helps developers determine whether the agent is **doing its job effectively**." }
+      ]
+    },
+    {
+      "heading": "The Five Types of Intelligent Agents",
+      "blocks": [
+        { "type": "table", "head": ["Agent type", "How it decides", "Example"], "rows": [
+          ["Simple Reflex", "Uses **only the current observation** and predefined **condition-action rules**; ignores history", "Automatic door"],
+          ["Model-Based Reflex", "Uses current observations plus an **internal model** of the environment; remembers parts it cannot currently see", "Robot vacuum"],
+          ["Goal-Based", "Chooses actions that help **reach a specific goal**", "GPS navigation"],
+          ["Utility-Based", "Compares outcomes and picks the **highest expected benefit** (utility function)", "Delivery route optimization"],
+          ["Learning", "**Improves** its performance from experience, feedback, or data", "Movie recommendation system"]
+        ] },
+        { "type": "list", "title": "The examples in detail", "items": [
+          "**Automatic door** — the motion sensor detects a person and the door opens; no movement for a while, the door closes.",
+          "**Robot vacuum** — remembers walls, furniture, and cleaned areas, and uses that stored information to navigate even when an obstacle is no longer visible.",
+          "**GPS navigation** — receives your destination, evaluates possible routes, and selects one to reach it.",
+          "**Delivery route optimization** — weighs travel time, fuel, road conditions, and priorities; even if two routes reach the same place, it picks the best overall combination of speed and cost.",
+          "**Movie recommendation** — studies what users watch, like, or skip to improve future recommendations."
+        ] },
+        { "type": "tip", "text": "Ask in order: **Does it learn?** → Learning. **Does it compare which outcome is better?** → Utility-Based. **Does it work toward a goal?** → Goal-Based. **Does it remember / keep a model?** → Model-Based. **Only reacts to the present with rules?** → Simple Reflex." }
+      ]
+    },
+    {
+      "heading": "Understanding Their Differences",
+      "blocks": [
+        { "type": "p", "text": "Consider a robot that needs to clean a house:" },
+        { "type": "table", "head": ["Agent type", "How the cleaning robot behaves"], "rows": [
+          ["Simple Reflex", "Cleans **whenever it detects dirt**"],
+          ["Model-Based Reflex", "**Remembers the layout** of the room and previously observed obstacles"],
+          ["Goal-Based", "**Plans actions** to clean all required areas"],
+          ["Utility-Based", "Chooses a strategy that **balances** cleaning quality, time, and battery consumption"],
+          ["Learning", "**Improves** its cleaning strategy based on previous cleaning experiences"]
+        ] },
+        { "type": "tip", "text": "These are different agent architectures and capabilities. A real-world system may **combine multiple approaches** rather than using only one." }
+      ]
+    },
+    {
+      "heading": "Types of Agent Environments",
+      "blocks": [
+        { "type": "p", "text": "An **Agent Environment** is the surroundings and conditions in which an agent operates. It affects how the agent collects information, makes decisions, and performs actions." },
+        { "type": "table", "head": ["Environment", "Meaning", "Example"], "rows": [
+          ["Fully Observable", "Agent can access **all relevant information** needed to decide", "Chess AI sees the positions of all pieces"],
+          ["Partially Observable", "Agent **cannot access all** relevant information at a given time", "Self-driving car can't see a pedestrian hidden behind another vehicle"],
+          ["Deterministic", "An action produces a **predictable result**", "Calculator: 5 + 5 always gives 10"],
+          ["Stochastic", "Outcomes involve **uncertainty or randomness**", "Self-driving car in traffic with unpredictable drivers"],
+          ["Episodic", "Each decision is **independent** of previous decisions", "Image classifier labeling each uploaded image as cat or dog"],
+          ["Sequential", "Current decisions **affect future** situations", "Chess AI considering how a move affects the next moves"],
+          ["Static", "Does **not change** while the agent is deciding", "A printed Sudoku puzzle"],
+          ["Dynamic", "**Can change** while the agent is deciding or acting", "Self-driving car on busy, changing roads"],
+          ["Discrete", "A **limited, clearly separated** number of states, actions, or values", "Chessboard — each piece is on a specific square"],
+          ["Continuous", "States or measurements take **values within a range**", "Robot controlling its speed, position, and movement"],
+          ["Single-Agent", "Only **one agent** performs the task", "A program solving a Sudoku puzzle alone"],
+          ["Multi-Agent", "**Multiple agents interact**, cooperatively or competitively", "Several autonomous vehicles sharing the same road"]
+        ] }
+      ]
+    },
+    {
+      "heading": "Environment Classification Summary",
+      "blocks": [
+        { "type": "table", "head": ["Classification", "First type", "Second type"], "rows": [
+          ["Observability", "Fully Observable", "Partially Observable"],
+          ["Predictability", "Deterministic", "Stochastic"],
+          ["Decision Structure", "Episodic", "Sequential"],
+          ["Changes", "Static", "Dynamic"],
+          ["State Representation", "Discrete", "Continuous"],
+          ["Number of Agents", "Single-Agent", "Multi-Agent"]
+        ] },
+        { "type": "tip", "text": "The **self-driving car** is the go-to example for the \"harder\" side: **partially observable, stochastic, dynamic**, and (with other vehicles) **multi-agent**. **Chess** is fully observable, sequential, and discrete. **Sudoku** is static and single-agent." }
+      ]
+    }
+  ]
+}

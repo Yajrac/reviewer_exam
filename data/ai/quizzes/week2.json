@@ -1,0 +1,241 @@
+{
+  "title": "Week 2 Quiz — Intelligent Agents and Their Environments",
+  "questions": [
+    {
+      "type": "mcq",
+      "question": "Which best describes an Intelligent Agent?",
+      "choices": [
+        "A system that observes its surroundings, makes decisions, and performs actions to achieve a goal",
+        "Any device that stores data permanently",
+        "A program that only displays information to the user",
+        "A computer that always needs full human control to work"
+      ],
+      "answer": 0,
+      "explanation": "An intelligent agent observes, receives information, decides, and acts to achieve a goal. It can work independently or with limited human help."
+    },
+    {
+      "type": "mcq",
+      "question": "In the robot vacuum example, what is the ENVIRONMENT?",
+      "choices": ["The robot vacuum", "The room", "The motor", "The cleaning program"],
+      "answer": 1,
+      "explanation": "The robot vacuum is the agent. The room is the environment, with its floor condition, furniture, walls, and cleaning area."
+    },
+    {
+      "type": "id",
+      "question": "Components used to collect information from the environment, allowing the agent to perceive what is happening.",
+      "answer": "Sensors",
+      "accept": ["sensor"],
+      "explanation": "Sensors perceive. Examples are a camera, microphone, temperature sensor, motion detector, and GPS receiver."
+    },
+    {
+      "type": "id",
+      "question": "Components that allow an agent to perform actions or affect its environment.",
+      "answer": "Actuators",
+      "accept": ["actuator"],
+      "explanation": "Actuators act. Examples are motors, robotic arms, speakers, mechanical wheels, and electronic switches."
+    },
+    {
+      "type": "mcq",
+      "question": "Which of the following is an ACTUATOR?",
+      "choices": ["Camera", "GPS receiver", "Robotic arm", "Temperature sensor"],
+      "answer": 2,
+      "explanation": "A robotic arm performs actions. The other three are sensors that receive information."
+    },
+    {
+      "type": "tf",
+      "question": "Sensors are used to act, while actuators are used to perceive.",
+      "answer": false,
+      "explanation": "It's the reverse. Sensors perceive and actuators act."
+    },
+    {
+      "type": "mcq",
+      "question": "What describes how an agent selects an action based on the information it receives?",
+      "choices": ["Agent Program", "Agent Function", "Performance Measure", "Utility Function"],
+      "answer": 1,
+      "explanation": "The Agent Function connects what the agent observes with what it decides to do."
+    },
+    {
+      "type": "mcq",
+      "question": "What is the actual software or set of instructions that implements the agent function?",
+      "choices": ["Agent Program", "Agent Environment", "Actuator", "Internal model"],
+      "answer": 0,
+      "explanation": "The Agent Program is the real code that carries out the agent function."
+    },
+    {
+      "type": "mcq",
+      "question": "In the robot vacuum's agent function, what action is selected when \"Battery is low\"?",
+      "choices": ["Start cleaning", "Change direction", "Return to charging station", "Stop cleaning"],
+      "answer": 2,
+      "explanation": "Dirt detected leads to start cleaning, obstacle to change direction, low battery to return to the charging station, and a clean room to stop cleaning."
+    },
+    {
+      "type": "tf",
+      "question": "A rational agent always makes the perfect decision.",
+      "answer": false,
+      "explanation": "Being rational means choosing a reasonable action based on what it knows. It can still make mistakes."
+    },
+    {
+      "type": "mcq",
+      "question": "A delivery robot can take Route A (shorter, heavy traffic) or Route B (longer, less traffic). Why might a rational agent choose Route B?",
+      "choices": [
+        "Because it is the longest route",
+        "Because it expects to finish the delivery faster despite the longer distance",
+        "Because it knows the exact future traffic with certainty",
+        "Because rational agents always avoid short routes"
+      ],
+      "answer": 1,
+      "explanation": "The rational choice is the one that best meets the goal (fast delivery) using the available information."
+    },
+    {
+      "type": "mcq",
+      "question": "Which describes OMNISCIENCE (not rationality)?",
+      "choices": [
+        "Works with limited information",
+        "Can still make mistakes",
+        "Knows all possible outcomes and the actual result of every action",
+        "Makes the best decision using available information"
+      ],
+      "answer": 2,
+      "explanation": "Omniscience means complete knowledge of everything. Intelligent agents are designed to be rational, not omniscient."
+    },
+    {
+      "type": "id",
+      "question": "The standard used to evaluate how successfully an intelligent agent achieves its objective.",
+      "answer": "Performance Measure",
+      "accept": ["performance measures"],
+      "explanation": "For a robot vacuum, examples include dirt removed, time, collisions, battery use, and the percentage of the room cleaned."
+    },
+    {
+      "type": "mcq",
+      "question": "An automatic door opens when its motion sensor detects a person, using only predefined condition-action rules. What type of agent is it?",
+      "choices": ["Simple Reflex Agent", "Model-Based Reflex Agent", "Goal-Based Agent", "Learning Agent"],
+      "answer": 0,
+      "explanation": "A Simple Reflex Agent uses only the current observation and condition-action rules, without considering history."
+    },
+    {
+      "type": "mcq",
+      "question": "A robot vacuum remembers the locations of walls and previously cleaned areas, even when they are no longer visible. What type of agent is it?",
+      "choices": ["Simple Reflex Agent", "Model-Based Reflex Agent", "Utility-Based Agent", "Goal-Based Agent"],
+      "answer": 1,
+      "explanation": "A Model-Based Reflex Agent keeps an internal model of the environment, including parts it can't currently see."
+    },
+    {
+      "type": "mcq",
+      "question": "A GPS navigation system receives your destination and calculates a route to reach it. What type of agent is it?",
+      "choices": ["Learning Agent", "Simple Reflex Agent", "Goal-Based Agent", "Model-Based Reflex Agent"],
+      "answer": 2,
+      "explanation": "A Goal-Based Agent makes decisions based on a desired goal or destination."
+    },
+    {
+      "type": "mcq",
+      "question": "A delivery system weighs travel time, fuel, and road conditions, and picks the route with the best overall combination of speed and cost. What type of agent is it?",
+      "choices": ["Goal-Based Agent", "Utility-Based Agent", "Simple Reflex Agent", "Model-Based Reflex Agent"],
+      "answer": 1,
+      "explanation": "A Utility-Based Agent compares outcomes and selects the highest expected benefit, not just any route that reaches the goal."
+    },
+    {
+      "type": "mcq",
+      "question": "A movie recommendation system studies what users watch, like, or skip to improve future suggestions. What type of agent is it?",
+      "choices": ["Utility-Based Agent", "Goal-Based Agent", "Learning Agent", "Simple Reflex Agent"],
+      "answer": 2,
+      "explanation": "A Learning Agent improves its performance through experience, feedback, or data."
+    },
+    {
+      "type": "mcq",
+      "question": "A thermostat turns on the heater whenever the current temperature is below 20°C, using a fixed rule and no memory. Which agent type fits best?",
+      "choices": ["Simple Reflex Agent", "Learning Agent", "Utility-Based Agent", "Goal-Based Agent"],
+      "answer": 0,
+      "explanation": "It reacts only to the current reading with a condition-action rule, which is a Simple Reflex Agent."
+    },
+    {
+      "type": "id",
+      "question": "In a Utility-Based Agent, what is used to rate how desirable each possible outcome is? (Two words.)",
+      "answer": "Utility function",
+      "accept": ["utility functions"],
+      "explanation": "The utility-based agent picks the action with the highest expected benefit based on its utility function."
+    },
+    {
+      "type": "tf",
+      "question": "A real-world intelligent system may combine multiple agent approaches instead of using only one type.",
+      "answer": true,
+      "explanation": "The five types are architectures and capabilities, and real systems often combine them."
+    },
+    {
+      "type": "mcq",
+      "question": "A chess AI can see the positions of all pieces on the board. This environment is:",
+      "choices": ["Partially observable", "Fully observable", "Stochastic", "Continuous"],
+      "answer": 1,
+      "explanation": "Fully observable means the agent can access all relevant information needed to decide."
+    },
+    {
+      "type": "mcq",
+      "question": "A self-driving car cannot see a pedestrian hidden behind another vehicle. This environment is:",
+      "choices": ["Fully observable", "Partially observable", "Static", "Episodic"],
+      "answer": 1,
+      "explanation": "Partially observable means the agent can't access all relevant information at a given time."
+    },
+    {
+      "type": "mcq",
+      "question": "On a basic calculator, entering 5 + 5 always produces 10. This environment is:",
+      "choices": ["Stochastic", "Dynamic", "Deterministic", "Multi-agent"],
+      "answer": 2,
+      "explanation": "Deterministic means an action always produces a predictable result."
+    },
+    {
+      "type": "mcq",
+      "question": "Traffic where other drivers may behave unpredictably is an example of which environment?",
+      "choices": ["Deterministic", "Stochastic", "Static", "Discrete"],
+      "answer": 1,
+      "explanation": "Stochastic means outcomes involve uncertainty or randomness."
+    },
+    {
+      "type": "mcq",
+      "question": "An image classifier labels each uploaded picture as a cat or a dog, independently of previous pictures. This environment is:",
+      "choices": ["Sequential", "Episodic", "Dynamic", "Multi-agent"],
+      "answer": 1,
+      "explanation": "Episodic means each decision is handled independently of previous decisions."
+    },
+    {
+      "type": "mcq",
+      "question": "A chess AI must consider how its current move will affect future moves. This environment is:",
+      "choices": ["Episodic", "Static", "Sequential", "Single-agent"],
+      "answer": 2,
+      "explanation": "Sequential means current decisions affect future situations and actions."
+    },
+    {
+      "type": "mcq",
+      "question": "A printed Sudoku puzzle does not change while the system solves it. This environment is:",
+      "choices": ["Dynamic", "Static", "Stochastic", "Continuous"],
+      "answer": 1,
+      "explanation": "Static means the environment does not change while the agent is deciding."
+    },
+    {
+      "type": "mcq",
+      "question": "A robot controls its speed and position using continuously changing measurements. This environment is:",
+      "choices": ["Discrete", "Continuous", "Episodic", "Deterministic"],
+      "answer": 1,
+      "explanation": "Continuous means states or measurements take values within a range. A chessboard's fixed squares are discrete."
+    },
+    {
+      "type": "mcq",
+      "question": "Multiple autonomous vehicles share the same road and adjust their movements based on one another. This environment is:",
+      "choices": ["Single-agent", "Multi-agent", "Static", "Fully observable"],
+      "answer": 1,
+      "explanation": "Multi-agent means multiple agents interact, either cooperatively or competitively."
+    },
+    {
+      "type": "mcq",
+      "question": "In the environment classification summary, the pair Episodic / Sequential belongs to which classification?",
+      "choices": ["Observability", "Predictability", "Decision Structure", "State Representation"],
+      "answer": 2,
+      "explanation": "Observability covers fully/partially observable. Predictability covers deterministic/stochastic. Decision Structure covers episodic/sequential. State Representation covers discrete/continuous."
+    },
+    {
+      "type": "id",
+      "question": "The environment classification that uses the pair Discrete / Continuous. (Two words.)",
+      "answer": "State Representation",
+      "accept": ["state representations"],
+      "explanation": "Discrete vs. Continuous is State Representation."
+    }
+  ]
+}

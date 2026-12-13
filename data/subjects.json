@@ -53,6 +53,21 @@
           "quiz": "data/nc101/quizzes/week3.json"
         }
       ]
+    },
+    {
+      "id": "ai",
+      "code": "AI",
+      "name": "Intelligent Agents & Environments",
+      "icon": "🤖",
+      "color": "#0b7a75",
+      "weeks": [
+        {
+          "week": 2,
+          "title": "Intelligent Agents and Their Environments",
+          "lesson": "data/ai/lessons/week2.json",
+          "quiz": "data/ai/quizzes/week2.json"
+        }
+      ]
     }
   ]
 }
