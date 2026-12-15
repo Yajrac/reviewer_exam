@@ -150,6 +150,329 @@
       ],
       "answer": 1,
       "explanation": "Two concentric rings send data in opposite directions. The second ring provides redundancy."
+    },
+    {
+      "type": "id",
+      "question": "The process of transferring data from one place to another or between two locations. (Two words.)",
+      "answer": "Data communication",
+      "accept": ["data communications"],
+      "explanation": "It works no matter where the two locations are or what format the data is in."
+    },
+    {
+      "type": "id",
+      "question": "The transmission type where data is sent ONE WAY only, from sender to receiver.",
+      "answer": "Simplex",
+      "accept": ["simplex data transmission", "simplex transmission"],
+      "explanation": "Simplex is one way, half-duplex is both ways but not at once, full-duplex is both ways at once."
+    },
+    {
+      "type": "id",
+      "question": "The transmission type where data travels both ways AT THE SAME TIME.",
+      "answer": "Full-duplex",
+      "accept": ["full duplex transmission", "full duplex data transmission"],
+      "explanation": "Full-duplex is the most common type in computer networks."
+    },
+    {
+      "type": "id",
+      "question": "The transmission type where data travels both ways, but NOT at the same time.",
+      "answer": "Half-duplex",
+      "accept": ["half duplex transmission", "half duplex data transmission"],
+      "explanation": "Only one side can send at a time."
+    },
+    {
+      "type": "id",
+      "question": "The network that connects devices in a limited area such as a room, office, or building. (Abbreviation or full name.)",
+      "answer": "LAN",
+      "accept": ["local area network"],
+      "explanation": "LAN stands for Local Area Network."
+    },
+    {
+      "type": "id",
+      "question": "The network that connects LANs and MANs across large areas such as different cities or regions. (Abbreviation or full name.)",
+      "answer": "WAN",
+      "accept": ["wide area network"],
+      "explanation": "WAN stands for Wide Area Network."
+    },
+    {
+      "type": "id",
+      "question": "What does MAN stand for in types of networks?",
+      "answer": "Metropolitan Area Network",
+      "accept": [],
+      "explanation": "A MAN connects multiple LANs across a city."
+    },
+    {
+      "type": "id",
+      "question": "What does CAN stand for in types of networks?",
+      "answer": "Campus Area Network",
+      "accept": [],
+      "explanation": "A CAN links multiple LANs across a campus."
+    },
+    {
+      "type": "id",
+      "question": "What does PAN stand for in types of networks?",
+      "answer": "Personal Area Network",
+      "accept": [],
+      "explanation": "A PAN connects one person's devices within a short range."
+    },
+    {
+      "type": "mcq",
+      "question": "Which list is arranged from SMALLEST to LARGEST coverage?",
+      "choices": ["LAN, PAN, MAN, CAN, GAN, WAN", "PAN, LAN, CAN, MAN, WAN, GAN", "GAN, WAN, MAN, CAN, LAN, PAN", "PAN, CAN, LAN, WAN, MAN, GAN"],
+      "answer": 1,
+      "explanation": "Remember P-L-C-M-W-G."
+    },
+    {
+      "type": "id",
+      "question": "The component of data communication that is the data itself, such as text, photos, sound, or video.",
+      "answer": "Message",
+      "accept": ["the message"],
+      "explanation": "The five components are message, sender, receiver, medium, and protocol."
+    },
+    {
+      "type": "id",
+      "question": "The component of data communication that is the channel carrying the message.",
+      "answer": "Medium",
+      "accept": ["the medium", "transmission medium"],
+      "explanation": "Examples are twisted pair wire, coaxial cable, fiber optic cable, and wireless."
+    },
+    {
+      "type": "mcq",
+      "question": "Which is NOT one of the five components of data communication?",
+      "choices": ["Message", "Sender", "Topology", "Protocol"],
+      "answer": 2,
+      "explanation": "The five components are message, sender, receiver, medium, and protocol."
+    },
+    {
+      "type": "id",
+      "question": "The protocol function that defines the most efficient route between sender and receiver.",
+      "answer": "Data routing",
+      "accept": ["routing"],
+      "explanation": "Data routing chooses the route; data sequencing numbers the packets."
+    },
+    {
+      "type": "mcq",
+      "question": "Which protocol function detects errors in messages?",
+      "choices": ["Flow control", "Data routing", "Order of transmission", "Error control"],
+      "answer": 3,
+      "explanation": "Often the receiver discards the message and the sender reissues it."
+    },
+    {
+      "type": "id",
+      "question": "The protocol function that gives all nodes access to the lines based on priority.",
+      "answer": "Order of transmission",
+      "accept": ["transmission order"],
+      "explanation": "An example of priority is the chronological order of sent messages."
+    },
+    {
+      "type": "id",
+      "question": "Data sequencing breaks a long message into smaller chunks called ________.",
+      "answer": "Packets",
+      "accept": ["packet", "data packets"],
+      "explanation": "Packets are numbered to prevent losing or duplicating them."
+    },
+    {
+      "type": "mcq",
+      "question": "Which career oversees information and network systems, and researches, designs, tests, and maintains them?",
+      "choices": ["Data Communication Analyst", "Data Communication Engineer", "Network Security Engineer", "Web Designer"],
+      "answer": 0,
+      "explanation": "The analyst researches which technologies best suit a company's needs."
+    },
+    {
+      "type": "mcq",
+      "question": "Which career designs services such as routers and may maintain VPN and MPLS networks?",
+      "choices": ["Data Communication Analyst", "Data Communication Engineer", "Network Security Engineer", "Database Administrator"],
+      "answer": 1,
+      "explanation": "The data communication engineer also designs network security systems."
+    },
+    {
+      "type": "id",
+      "question": "The physical and logical arrangement of nodes and connections in a network. (Two words.)",
+      "answer": "Network topology",
+      "accept": ["topology"],
+      "explanation": "It affects network performance, security, and scalability."
+    },
+    {
+      "type": "id",
+      "question": "Points of connection in a network that can send and receive data, such as computers and routers.",
+      "answer": "Nodes",
+      "accept": ["node"],
+      "explanation": "Network topologies have two primary components: nodes and links."
+    },
+    {
+      "type": "id",
+      "question": "The transmission media that send information between nodes, either wired or wireless.",
+      "answer": "Links",
+      "accept": ["link"],
+      "explanation": "Cables are the most common type of link."
+    },
+    {
+      "type": "id",
+      "question": "A node that connects two network segments to each other.",
+      "answer": "Bridge",
+      "accept": ["network bridge", "bridges"],
+      "explanation": "The bridge lets data flow between the two segments."
+    },
+    {
+      "type": "mcq",
+      "question": "Which cable is often used for high-speed internet and undersea communication?",
+      "choices": ["Coaxial cable", "Twisted-pair cable", "Fiber-optic cable", "Power cable"],
+      "answer": 2,
+      "explanation": "Fiber-optic cables carry pulses of light."
+    },
+    {
+      "type": "mcq",
+      "question": "Which cable is widely used for telephone lines?",
+      "choices": ["Fiber-optic cable", "Coaxial cable", "HDMI cable", "Twisted-pair cable"],
+      "answer": 3,
+      "explanation": "Twisted-pair cables are used for telephone lines and telecommunications networks."
+    },
+    {
+      "type": "tf",
+      "question": "Wireless links may have limitations in speed and security compared with wired links.",
+      "answer": true,
+      "explanation": "Wireless is flexible and easy to install, but may be slower and less secure."
+    },
+    {
+      "type": "id",
+      "question": "The type of topology that describes the PLACEMENT of components and how they are actually connected. (Physical or logical?)",
+      "answer": "Physical",
+      "accept": ["physical topology", "physical network topology"],
+      "explanation": "Physical = actual connections. Logical = how data flows."
+    },
+    {
+      "type": "id",
+      "question": "The type of topology that describes HOW DATA FLOWS, regardless of the actual connections. (Physical or logical?)",
+      "answer": "Logical",
+      "accept": ["logical topology", "logical network topology"],
+      "explanation": "Logical topology can differ significantly from physical topology."
+    },
+    {
+      "type": "id",
+      "question": "The simplest topology, made of two nodes connected by a single link.",
+      "answer": "Point-to-point",
+      "accept": ["point to point topology"],
+      "explanation": "It is easy to set up, but its use in modern networks is limited."
+    },
+    {
+      "type": "id",
+      "question": "The topology where every node connects to a single cable called the backbone.",
+      "answer": "Bus",
+      "accept": ["bus topology"],
+      "explanation": "If the backbone fails, the entire network goes down."
+    },
+    {
+      "type": "id",
+      "question": "The topology where all nodes are connected to a central hub.",
+      "answer": "Star",
+      "accept": ["star topology"],
+      "explanation": "If the hub fails, the whole network fails."
+    },
+    {
+      "type": "id",
+      "question": "The topology that combines elements of different topologies to meet specific needs.",
+      "answer": "Hybrid",
+      "accept": ["hybrid topology"],
+      "explanation": "Example: star and mesh combined to balance scalability and reliability."
+    },
+    {
+      "type": "id",
+      "question": "The highly interconnected topology where each node is directly linked to multiple other nodes.",
+      "answer": "Mesh",
+      "accept": ["mesh topology"],
+      "explanation": "Mesh has high resilience and fault tolerance, but it is complex and costly."
+    },
+    {
+      "type": "mcq",
+      "question": "Which is a DISADVANTAGE of a full mesh topology?",
+      "choices": ["Higher implementation and maintenance costs", "It has a single point of failure", "Data cannot be rerouted", "It supports only two nodes"],
+      "answer": 0,
+      "explanation": "Having so many connections raises cost and complexity."
+    },
+    {
+      "type": "mcq",
+      "question": "In a star network, what happens if ONE regular node fails?",
+      "choices": ["The entire network goes down", "The rest of the network is unaffected", "Data flows in a circle", "The hub is replaced automatically"],
+      "answer": 1,
+      "explanation": "The network stays up as long as the central hub works."
+    },
+    {
+      "type": "mcq",
+      "question": "Why does a bus topology slow down as more nodes are added?",
+      "choices": ["The hub becomes overloaded", "Each node gets two neighbors", "The risk of data collisions increases", "Data can travel in only one direction"],
+      "answer": 2,
+      "explanation": "All nodes share one cable, so more nodes means more collisions."
+    },
+    {
+      "type": "tf",
+      "question": "In full-duplex transmission, data can travel both ways at the same time.",
+      "answer": true,
+      "explanation": "It is the most common type in computer networks."
+    },
+    {
+      "type": "tf",
+      "question": "In simplex transmission, the receiver can also send data back to the sender.",
+      "answer": false,
+      "explanation": "Simplex is one way only, from sender to receiver."
+    },
+    {
+      "type": "tf",
+      "question": "A LAN covers a larger area than a WAN.",
+      "answer": false,
+      "explanation": "A LAN covers a room, office, or building. A WAN covers different cities or regions."
+    },
+    {
+      "type": "tf",
+      "question": "The protocol is followed by both the sender and the receiver.",
+      "answer": true,
+      "explanation": "The protocol is the set of rules that governs their communication."
+    },
+    {
+      "type": "tf",
+      "question": "Data sequencing numbers packets to prevent losing or duplicating them.",
+      "answer": true,
+      "explanation": "It breaks a long message into smaller chunks called packets."
+    },
+    {
+      "type": "tf",
+      "question": "Flow control finds the most efficient route between sender and receiver.",
+      "answer": false,
+      "explanation": "That is data routing. Flow control keeps a fast sender from overwhelming a slower receiver."
+    },
+    {
+      "type": "tf",
+      "question": "The two primary components of a network topology are nodes and links.",
+      "answer": true,
+      "explanation": "Nodes send and receive data; links are the transmission media between them."
+    },
+    {
+      "type": "tf",
+      "question": "In a bus topology, the network keeps working even if the backbone fails.",
+      "answer": false,
+      "explanation": "The backbone is a single point of failure. If it fails, the entire network goes down."
+    },
+    {
+      "type": "tf",
+      "question": "In a star topology, the network still works even if the central hub goes down.",
+      "answer": false,
+      "explanation": "If the central hub goes down, the entire network goes down with it."
+    },
+    {
+      "type": "tf",
+      "question": "In a mesh topology, data can reroute through other paths if a connection fails.",
+      "answer": true,
+      "explanation": "These redundant paths give mesh its fault tolerance."
+    },
+    {
+      "type": "tf",
+      "question": "A tree network that combines star and bus is also an example of a hybrid topology.",
+      "answer": true,
+      "explanation": "A hybrid topology combines elements of different topologies."
+    },
+    {
+      "type": "tf",
+      "question": "A point-to-point topology connects all nodes to a central hub.",
+      "answer": false,
+      "explanation": "That is a star topology. Point-to-point is two nodes connected by a single link."
     }
   ]
 }

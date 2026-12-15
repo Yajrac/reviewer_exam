@@ -4,6 +4,8 @@
 // instant = false -> no feedback until the end (mock exam)
 // timeLimit       -> optional, in seconds; when it runs out the quiz ends
 //                    and unanswered questions count as wrong
+// limit           -> optional; ask only this many questions, picked at random
+//                    (a new set on every take, including Retry)
 import { escapeHtml, fmt, shuffle, normalize } from "./utils.js";
 import { play } from "./sound.js";
 
@@ -61,8 +63,8 @@ export function checkId(q, given) {
 }
 
 export function runQuiz(root, opts) {
-  const { title, subtitle, instant, onFinish, backHref, backLabel, timeLimit } = opts;
-  const items = prepare(opts.questions);
+  const { title, subtitle, instant, onFinish, backHref, backLabel, timeLimit, limit } = opts;
+  const items = prepare(opts.questions).slice(0, limit); // prepare() shuffles first
   const results = []; // { given, correct }
   let index = 0;
   let selected = null; // chosen choice index (mcq/tf)
@@ -276,7 +278,7 @@ export function runQuiz(root, opts) {
             : ""
         }
         <div class="actions">
-          <button class="btn" id="retryBtn">Retry (reshuffled)</button>
+          <button class="btn" id="retryBtn">${limit < opts.questions.length ? "Retry (new questions)" : "Retry (reshuffled)"}</button>
           <a class="btn secondary" href="${backHref}">${escapeHtml(backLabel)}</a>
         </div>
       </div>

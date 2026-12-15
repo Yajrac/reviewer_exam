@@ -236,6 +236,287 @@
       "answer": "State Representation",
       "accept": ["state representations"],
       "explanation": "Discrete vs. Continuous is State Representation."
+    },
+    {
+      "type": "id",
+      "question": "A system that observes its surroundings, makes decisions, and performs actions to achieve a goal. (Two words.)",
+      "answer": "Intelligent Agent",
+      "accept": ["intelligent agents", "agent", "an intelligent agent"],
+      "explanation": "An intelligent agent observes, decides, and acts."
+    },
+    {
+      "type": "id",
+      "question": "Everything around the agent that it interacts with.",
+      "answer": "Environment",
+      "accept": ["the environment", "agent environment"],
+      "explanation": "For a robot vacuum, the environment is the room."
+    },
+    {
+      "type": "mcq",
+      "question": "Which of these is a SENSOR?",
+      "choices": ["Motor", "Speaker", "Electronic switch", "Motion detector"],
+      "answer": 3,
+      "explanation": "A motion detector collects information. Motors, speakers, and switches perform actions."
+    },
+    {
+      "type": "id",
+      "question": "It describes how an agent selects an action based on the information it receives. (Two words.)",
+      "answer": "Agent Function",
+      "accept": ["function", "the agent function"],
+      "explanation": "The agent function is the rule; the agent program is the software that implements it."
+    },
+    {
+      "type": "id",
+      "question": "The actual software or instructions that implement the agent function. (Two words.)",
+      "answer": "Agent Program",
+      "accept": ["program", "the agent program"],
+      "explanation": "It contains the logic that processes information and selects an action."
+    },
+    {
+      "type": "mcq",
+      "question": "In the robot vacuum's agent function, what action is selected when an obstacle is detected?",
+      "choices": ["Change direction", "Start cleaning", "Stop cleaning", "Return to charging station"],
+      "answer": 0,
+      "explanation": "An obstacle leads to changing direction; dirt leads to cleaning."
+    },
+    {
+      "type": "id",
+      "question": "An agent that selects the most appropriate action based on the information available. (Two words.)",
+      "answer": "Rational Agent",
+      "accept": ["rational", "rational agents"],
+      "explanation": "It chooses a reasonable action, not always a perfect one."
+    },
+    {
+      "type": "id",
+      "question": "The term for having COMPLETE knowledge of everything, including all possible outcomes.",
+      "answer": "Omniscience",
+      "accept": ["omniscient"],
+      "explanation": "Rationality works with limited information; omniscience knows everything."
+    },
+    {
+      "type": "tf",
+      "question": "A rational agent can still make mistakes.",
+      "answer": true,
+      "explanation": "It works with limited information, so its best decision may still turn out wrong."
+    },
+    {
+      "type": "mcq",
+      "question": "Which is NOT a performance measure for the robot vacuum in the lesson?",
+      "choices": ["Amount of dirt removed", "Color of the vacuum", "Number of collisions", "Battery consumption"],
+      "answer": 1,
+      "explanation": "The others listed are time required to clean and percentage of the room cleaned."
+    },
+    {
+      "type": "id",
+      "question": "The agent type that uses ONLY current information and condition-action rules.",
+      "answer": "Simple Reflex Agent",
+      "accept": ["simple reflex", "simple reflex agents"],
+      "explanation": "Example: an automatic door."
+    },
+    {
+      "type": "id",
+      "question": "The agent type that keeps an INTERNAL MODEL of its environment.",
+      "answer": "Model-Based Reflex Agent",
+      "accept": ["model based", "model based agent", "model based reflex"],
+      "explanation": "Example: a robot vacuum that remembers walls and cleaned areas."
+    },
+    {
+      "type": "id",
+      "question": "The agent type that selects actions based on a specific OBJECTIVE or destination.",
+      "answer": "Goal-Based Agent",
+      "accept": ["goal based", "goal based agents"],
+      "explanation": "Example: a GPS navigation system."
+    },
+    {
+      "type": "id",
+      "question": "The agent type that compares outcomes and picks the HIGHEST expected benefit.",
+      "answer": "Utility-Based Agent",
+      "accept": ["utility based", "utility based agents"],
+      "explanation": "Example: delivery route optimization."
+    },
+    {
+      "type": "id",
+      "question": "The agent type that IMPROVES from experience, feedback, or additional data.",
+      "answer": "Learning Agent",
+      "accept": ["learning", "learning agents"],
+      "explanation": "Example: a movie recommendation system."
+    },
+    {
+      "type": "mcq",
+      "question": "A house-cleaning robot balances cleaning quality, time, and battery consumption. What type of agent is it?",
+      "choices": ["Simple Reflex Agent", "Learning Agent", "Utility-Based Agent", "Model-Based Reflex Agent"],
+      "answer": 2,
+      "explanation": "Balancing several factors to get the best outcome is utility-based."
+    },
+    {
+      "type": "mcq",
+      "question": "A house-cleaning robot plans actions to clean ALL required areas. What type of agent is it?",
+      "choices": ["Simple Reflex Agent", "Learning Agent", "Model-Based Reflex Agent", "Goal-Based Agent"],
+      "answer": 3,
+      "explanation": "Planning actions to reach an objective is goal-based."
+    },
+    {
+      "type": "id",
+      "question": "The environment where the agent can access ALL relevant information. (Two words.)",
+      "answer": "Fully Observable",
+      "accept": ["fully observable environment"],
+      "explanation": "Example: a chess AI that sees every piece."
+    },
+    {
+      "type": "id",
+      "question": "The environment where the agent CANNOT access all relevant information at a given time. (Two words.)",
+      "answer": "Partially Observable",
+      "accept": ["partially observable environment"],
+      "explanation": "Example: a pedestrian hidden behind another vehicle."
+    },
+    {
+      "type": "id",
+      "question": "The environment where an action produces a PREDICTABLE result.",
+      "answer": "Deterministic",
+      "accept": ["deterministic environment"],
+      "explanation": "Example: 5 + 5 on a calculator always gives 10."
+    },
+    {
+      "type": "id",
+      "question": "The environment where outcomes involve UNCERTAINTY or randomness.",
+      "answer": "Stochastic",
+      "accept": ["stochastic environment"],
+      "explanation": "Example: traffic with unpredictable drivers."
+    },
+    {
+      "type": "id",
+      "question": "The environment where each decision is INDEPENDENT of previous decisions.",
+      "answer": "Episodic",
+      "accept": ["episodic environment"],
+      "explanation": "Example: classifying separate images as cat or dog."
+    },
+    {
+      "type": "id",
+      "question": "The environment where current decisions AFFECT future situations.",
+      "answer": "Sequential",
+      "accept": ["sequential environment"],
+      "explanation": "Example: chess, where one move affects the next moves."
+    },
+    {
+      "type": "id",
+      "question": "The environment that does NOT change while the agent is making a decision.",
+      "answer": "Static",
+      "accept": ["static environment"],
+      "explanation": "Example: a printed Sudoku puzzle."
+    },
+    {
+      "type": "id",
+      "question": "The environment that CAN change while the agent is processing or acting.",
+      "answer": "Dynamic",
+      "accept": ["dynamic environment"],
+      "explanation": "Example: busy roads with changing traffic."
+    },
+    {
+      "type": "id",
+      "question": "The environment with a limited or clearly separated number of states, actions, or values.",
+      "answer": "Discrete",
+      "accept": ["discrete environment"],
+      "explanation": "Example: a chessboard with specific squares."
+    },
+    {
+      "type": "id",
+      "question": "The environment where measurements can take values within a RANGE.",
+      "answer": "Continuous",
+      "accept": ["continuous environment"],
+      "explanation": "Example: a robot's speed and position."
+    },
+    {
+      "type": "mcq",
+      "question": "A program solves a Sudoku puzzle on its own. How many agents does this environment have?",
+      "choices": ["Single-agent", "Multi-agent", "Partially observable", "Stochastic"],
+      "answer": 0,
+      "explanation": "Only one agent is responsible for the task."
+    },
+    {
+      "type": "mcq",
+      "question": "In the classification summary, Deterministic / Stochastic belongs to:",
+      "choices": ["Observability", "Predictability", "Changes", "Decision Structure"],
+      "answer": 1,
+      "explanation": "Deterministic results are predictable; stochastic results are uncertain."
+    },
+    {
+      "type": "mcq",
+      "question": "In the classification summary, Static / Dynamic belongs to:",
+      "choices": ["Predictability", "State Representation", "Changes", "Number of Agents"],
+      "answer": 2,
+      "explanation": "Static environments do not change; dynamic environments can."
+    },
+    {
+      "type": "tf",
+      "question": "An intelligent agent can operate independently or with limited human assistance.",
+      "answer": true,
+      "explanation": "It depends on how the agent is designed."
+    },
+    {
+      "type": "tf",
+      "question": "In the robot vacuum example, the room is the agent.",
+      "answer": false,
+      "explanation": "The robot vacuum is the agent. The room is its environment."
+    },
+    {
+      "type": "tf",
+      "question": "A camera is an example of an actuator.",
+      "answer": false,
+      "explanation": "A camera is a sensor because it collects information."
+    },
+    {
+      "type": "tf",
+      "question": "The agent program is the actual software that implements the agent function.",
+      "answer": true,
+      "explanation": "The function is the rule; the program carries it out."
+    },
+    {
+      "type": "tf",
+      "question": "Rationality and omniscience mean the same thing.",
+      "answer": false,
+      "explanation": "Rationality uses available information. Omniscience means complete knowledge of everything."
+    },
+    {
+      "type": "tf",
+      "question": "A performance measure is used to evaluate how successfully an agent achieves its objective.",
+      "answer": true,
+      "explanation": "It helps developers know if the agent is doing its job effectively."
+    },
+    {
+      "type": "tf",
+      "question": "A Simple Reflex Agent considers the complete history of its previous observations.",
+      "answer": false,
+      "explanation": "It uses only the current information and condition-action rules."
+    },
+    {
+      "type": "tf",
+      "question": "A Model-Based Reflex Agent can keep information about things it cannot currently see.",
+      "answer": true,
+      "explanation": "It uses an internal model of the environment."
+    },
+    {
+      "type": "tf",
+      "question": "A Learning Agent can improve its performance from feedback.",
+      "answer": true,
+      "explanation": "It also learns from previous experiences and additional data."
+    },
+    {
+      "type": "tf",
+      "question": "In a static environment, conditions change while the agent is making a decision.",
+      "answer": false,
+      "explanation": "That is a dynamic environment. A static environment does not change."
+    },
+    {
+      "type": "tf",
+      "question": "An episodic environment means current decisions affect future situations.",
+      "answer": false,
+      "explanation": "That is a sequential environment. In an episodic one, each decision is independent."
+    },
+    {
+      "type": "tf",
+      "question": "In a multi-agent environment, agents may interact cooperatively or competitively.",
+      "answer": true,
+      "explanation": "Example: several autonomous vehicles sharing the same road."
     }
   ]
 }

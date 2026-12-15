@@ -128,6 +128,342 @@
       "answer": "Visual Display Unit",
       "accept": ["visual display units", "vdu", "vdus"],
       "explanation": "Monitors are also called Visual Display Units (VDUs), the computer's primary output device."
+    },
+    {
+      "type": "id",
+      "question": "The physical components of a computer, such as the CPU, memory, and I/O devices.",
+      "answer": "Hardware",
+      "accept": ["computer hardware"],
+      "explanation": "Hardware is the physical part of the computer. It is useless without software."
+    },
+    {
+      "type": "id",
+      "question": "The programs and instructions of a computer, such as the OS, compilers, and applications.",
+      "answer": "Software",
+      "accept": ["computer software"],
+      "explanation": "Software cannot run independently; it must be executed by hardware."
+    },
+    {
+      "type": "id",
+      "question": "The layer that describes the internal CPU design.",
+      "answer": "Microarchitecture",
+      "accept": ["micro architecture"],
+      "explanation": "Microarchitecture is the layer between the ISA and the hardware."
+    },
+    {
+      "type": "id",
+      "question": "What does ISA stand for?",
+      "answer": "Instruction Set Architecture",
+      "accept": [],
+      "explanation": "ISA (Instruction Set Architecture) is the contract between software and hardware."
+    },
+    {
+      "type": "id",
+      "question": "The system software that acts as a mediator between hardware and user programs.",
+      "answer": "Operating System",
+      "accept": ["os", "operating system (os)", "the operating system"],
+      "explanation": "The OS handles process, memory, file system, and device management."
+    },
+    {
+      "type": "id",
+      "question": "The FIRST step of the instruction execution cycle, where the instruction is taken from memory.",
+      "answer": "Fetch",
+      "accept": ["fetch instruction", "fetching", "fetch instruction from memory"],
+      "explanation": "The cycle is Fetch, Decode, Execute, Store."
+    },
+    {
+      "type": "id",
+      "question": "Software that converts high-level language into machine code.",
+      "answer": "Compiler",
+      "accept": ["compilers", "the compiler"],
+      "explanation": "The compiler also optimizes the code for the hardware, such as by using registers and reordering instructions."
+    },
+    {
+      "type": "id",
+      "question": "Signals from hardware to the CPU that request immediate attention.",
+      "answer": "Interrupts",
+      "accept": ["interrupt"],
+      "explanation": "Interrupts allow efficient multitasking."
+    },
+    {
+      "type": "mcq",
+      "question": "Which layer sits directly BELOW Application Software?",
+      "choices": ["System Software (OS)", "Microarchitecture", "Hardware", "Instruction Set Architecture (ISA)"],
+      "answer": 0,
+      "explanation": "From top to bottom: Application Software, System Software (OS), ISA, Microarchitecture, Hardware."
+    },
+    {
+      "type": "mcq",
+      "question": "Which of these is a function of the Operating System?",
+      "choices": ["Converting high-level code to machine code", "Process management", "Defining machine instructions", "Supplying electrical power"],
+      "answer": 1,
+      "explanation": "The OS functions are process management, memory management, file system, and device management."
+    },
+    {
+      "type": "mcq",
+      "question": "When an application prints a document, what is the correct flow?",
+      "choices": ["Application → Device driver → OS system call → Printer hardware", "Device driver → Application → OS system call → Printer hardware", "Application → OS system call → Device driver → Printer hardware", "OS system call → Application → Printer hardware → Device driver"],
+      "answer": 2,
+      "explanation": "The application asks the OS, the OS uses the device driver, and the driver controls the printer."
+    },
+    {
+      "type": "mcq",
+      "question": "In the Week 1 memory pyramid (Level 0 to Level 5), what is at Level 0?",
+      "choices": ["Cache Memory", "Main Memory (RAM)", "Virtual Memory", "CPU Registers"],
+      "answer": 3,
+      "explanation": "Level 0 is CPU Registers, the closest to the CPU and the fastest."
+    },
+    {
+      "type": "mcq",
+      "question": "In the Week 1 memory pyramid, which type of storage is the Optical Disk?",
+      "choices": ["Tertiary Storage", "Cache Memory", "Main Memory", "Secondary Disk Storage"],
+      "answer": 0,
+      "explanation": "Level 4 is Tertiary Storage (Optical Disk). Level 3 is Secondary Disk Storage."
+    },
+    {
+      "type": "mcq",
+      "question": "Which is NOT listed as a benefit of hardware–software interaction?",
+      "choices": ["Hardware independence", "Unlimited storage capacity", "Better resource utilization", "Portability of software"],
+      "answer": 1,
+      "explanation": "The four benefits are efficient system performance, hardware independence, better resource utilization, and portability of software."
+    },
+    {
+      "type": "tf",
+      "question": "Software can run independently without hardware.",
+      "answer": false,
+      "explanation": "Software cannot run independently; it must be executed by hardware."
+    },
+    {
+      "type": "id",
+      "question": "The most frequent and widely used input device, with a layout similar to a typewriter.",
+      "answer": "Keyboard",
+      "accept": ["keyboards", "the keyboard"],
+      "explanation": "The keyboard is the most widely used device for entering data."
+    },
+    {
+      "type": "mcq",
+      "question": "The four arrow keys, Home, End, Ctrl, and Esc belong to which type of keys?",
+      "choices": ["Special keys", "Function keys", "Control keys", "Typing keys"],
+      "answer": 2,
+      "explanation": "Control keys control the pointer and the screen."
+    },
+    {
+      "type": "mcq",
+      "question": "Enter, Shift, Caps Lock, Tab, and Print Screen belong to which type of keys?",
+      "choices": ["Control keys", "Numeric keys", "Function keys", "Special keys"],
+      "answer": 3,
+      "explanation": "These are the special keys listed in the module."
+    },
+    {
+      "type": "id",
+      "question": "The most common pointing device.",
+      "answer": "Mouse",
+      "accept": ["the mouse", "computer mouse"],
+      "explanation": "The left button selects or moves items; the right button shows extra menus."
+    },
+    {
+      "type": "id",
+      "question": "A pointing device with a spherical ball at both ends of a stick, primarily used in CAD and video games.",
+      "answer": "Joystick",
+      "accept": ["joy stick"],
+      "explanation": "The joystick can be moved in all four directions, and its function is similar to a mouse."
+    },
+    {
+      "type": "id",
+      "question": "A laptop accessory that works on behalf of a mouse, with a half-inserted ball moved by the fingers.",
+      "answer": "Track Ball",
+      "accept": ["trackball", "track balls"],
+      "explanation": "You move the ball with your fingers to move the cursor."
+    },
+    {
+      "type": "id",
+      "question": "A pen-like pointing device that contains a photocell and an optical system.",
+      "answer": "Light Pen",
+      "accept": ["lightpen", "light pens"],
+      "explanation": "It can select a menu item or draw on the monitor screen."
+    },
+    {
+      "type": "id",
+      "question": "An input device that works like a photocopier and converts images on paper to digital format.",
+      "answer": "Scanner",
+      "accept": ["scanners"],
+      "explanation": "The scanned image can be saved and modified before printing."
+    },
+    {
+      "type": "mcq",
+      "question": "Which device reads printed text character by character and turns it into machine-readable code?",
+      "choices": ["OCR", "OMR", "MICR", "Bar Code Reader"],
+      "answer": 0,
+      "explanation": "OCR stands for Optical Character Recognition. OMR reads marks; MICR reads magnetic ink."
+    },
+    {
+      "type": "id",
+      "question": "A device that reads data represented by light and dark lines.",
+      "answer": "Bar Code Reader",
+      "accept": ["barcode reader", "barcode scanner", "bar code scanner"],
+      "explanation": "It converts the bar code image into an alphanumeric value."
+    },
+    {
+      "type": "mcq",
+      "question": "Which INPUT device receives voice signals and converts them to digital form?",
+      "choices": ["Speaker", "Microphone", "Headphones", "Web Camera"],
+      "answer": 1,
+      "explanation": "The microphone is an audio input device. Speakers and headphones are output devices."
+    },
+    {
+      "type": "id",
+      "question": "The small dots that make up the image on a monitor.",
+      "answer": "Pixels",
+      "accept": ["pixel"],
+      "explanation": "The number of pixels determines the sharpness of the image."
+    },
+    {
+      "type": "id",
+      "question": "What does CRT stand for?",
+      "answer": "Cathode-Ray Tube",
+      "accept": ["cathode ray tubes"],
+      "explanation": "CRT is one of the two kinds of monitor screens. The other is the flat-panel display."
+    },
+    {
+      "type": "mcq",
+      "question": "Compared with a CRT monitor, a flat-panel display has:",
+      "choices": ["More volume and weight", "Higher power consumption", "Less volume, weight, and power consumption", "No pixels"],
+      "answer": 2,
+      "explanation": "Flat-panel displays can be hung on a wall or worn on the wrist."
+    },
+    {
+      "type": "id",
+      "question": "An output device that displays images on a big screen, generally used in theatres and auditoriums.",
+      "answer": "Projector",
+      "accept": ["projectors"],
+      "explanation": "Projectors are optical devices that show visuals on a screen."
+    },
+    {
+      "type": "id",
+      "question": "A pen-like output device that generates exact designs and requires a graphic card.",
+      "answer": "Plotter",
+      "accept": ["plotters"],
+      "explanation": "Plotters are used to make graphics and other images with exact designs."
+    },
+    {
+      "type": "id",
+      "question": "A device that lets blind users recognize data by running their fingers over it.",
+      "answer": "Braille Reader",
+      "accept": ["braille readers", "braille"],
+      "explanation": "It helps people with low or no vision read letters and other data."
+    },
+    {
+      "type": "id",
+      "question": "A system that uses satellite technology to track the location of users. (Abbreviation or full name.)",
+      "answer": "GPS",
+      "accept": ["global positioning system"],
+      "explanation": "GPS uses continuous latitude and longitude calculations."
+    },
+    {
+      "type": "mcq",
+      "question": "Which type of printer prints characters on a ribbon that is pressed against the paper?",
+      "choices": ["Laser printer", "Inkjet printer", "Non-impact printer", "Impact printer"],
+      "answer": 3,
+      "explanation": "Impact printers make physical contact with the paper, so they are noisy but cheap to run."
+    },
+    {
+      "type": "id",
+      "question": "A non-impact printer that uses spray technology and can print in color.",
+      "answer": "Inkjet Printer",
+      "accept": ["inkjet", "inkjet printers", "ink jet"],
+      "explanation": "Inkjet printers also produce high-quality prints."
+    },
+    {
+      "type": "id",
+      "question": "A non-impact printer that uses laser light to produce the dots that form characters.",
+      "answer": "Laser Printer",
+      "accept": ["laser", "laser printers"],
+      "explanation": "Laser and inkjet printers are the two non-impact printers in the module."
+    },
+    {
+      "type": "tf",
+      "question": "Non-impact printers are noisier than impact printers.",
+      "answer": false,
+      "explanation": "Impact printers are quite noisy. Non-impact printers are faster and make little noise."
+    },
+    {
+      "type": "mcq",
+      "question": "When you copy files ONTO a USB flash drive, the drive is acting as:",
+      "choices": ["An output device", "An input device", "A pointing device", "A processing device"],
+      "answer": 0,
+      "explanation": "Copying files onto it is output. Reading files from it is input, which is why it is a hybrid device."
+    },
+    {
+      "type": "tf",
+      "question": "The ISA is considered a contract between software and hardware.",
+      "answer": true,
+      "explanation": "It defines machine instructions, registers, data types, addressing modes, and memory access methods."
+    },
+    {
+      "type": "tf",
+      "question": "Application software controls the hardware resources directly, without using the OS.",
+      "answer": false,
+      "explanation": "Application software uses OS services. The OS controls the hardware resources."
+    },
+    {
+      "type": "tf",
+      "question": "Without device drivers, hardware cannot be used by software.",
+      "answer": true,
+      "explanation": "Drivers are what let the OS communicate with the hardware."
+    },
+    {
+      "type": "tf",
+      "question": "One device driver is shared by all hardware devices.",
+      "answer": false,
+      "explanation": "Each hardware device has its own driver."
+    },
+    {
+      "type": "tf",
+      "question": "In the instruction execution cycle, the instruction is executed before it is decoded.",
+      "answer": false,
+      "explanation": "The order is Fetch, Decode, Execute, Store."
+    },
+    {
+      "type": "tf",
+      "question": "Faster memory is located closer to the CPU.",
+      "answer": true,
+      "explanation": "CPU registers are the closest and the fastest."
+    },
+    {
+      "type": "tf",
+      "question": "The compiler can reorder instructions for pipeline efficiency.",
+      "answer": true,
+      "explanation": "It also uses registers instead of memory to optimize the code."
+    },
+    {
+      "type": "tf",
+      "question": "A microphone is an output device.",
+      "answer": false,
+      "explanation": "A microphone is an input device. It receives voice signals and converts them to digital form."
+    },
+    {
+      "type": "tf",
+      "question": "A web camera is an input device.",
+      "answer": true,
+      "explanation": "It records a video image of the scene in front of it."
+    },
+    {
+      "type": "tf",
+      "question": "OMR is used in banks to read the magnetic ink on cheques.",
+      "answer": false,
+      "explanation": "That is MICR. OMR is used in schools to check objective exams."
+    },
+    {
+      "type": "tf",
+      "question": "An impact printer makes physical contact with the paper to create an image.",
+      "answer": true,
+      "explanation": "Characters on a ribbon are pressed against the paper."
+    },
+    {
+      "type": "tf",
+      "question": "A line printer prints one character at a time.",
+      "answer": false,
+      "explanation": "A line printer prints one line at a time. A character printer prints one character at a time."
     }
   ]
 }

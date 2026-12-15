@@ -115,6 +115,237 @@
       "answer": "Network Protocol",
       "accept": ["protocol", "protocols", "network protocols"],
       "explanation": "A network protocol provides the rules for communication."
+    },
+    {
+      "type": "id",
+      "question": "A group of computers and other devices connected to share information, resources, and services. (Two words.)",
+      "answer": "Computer network",
+      "accept": ["network", "computer networks"],
+      "explanation": "Network components are what make communication between these devices possible."
+    },
+    {
+      "type": "id",
+      "question": "The device that connects DIFFERENT networks and forwards data packets toward their destination.",
+      "answer": "Router",
+      "accept": ["routers", "wifi router"],
+      "explanation": "Example: a home Wi-Fi router connects your local network to the internet."
+    },
+    {
+      "type": "id",
+      "question": "The device that connects multiple devices within the SAME LAN and forwards data only to the intended device.",
+      "answer": "Switch",
+      "accept": ["switches", "network switch"],
+      "explanation": "A hub also connects devices, but it broadcasts to all ports."
+    },
+    {
+      "type": "id",
+      "question": "What does NIC stand for?",
+      "answer": "Network Interface Card",
+      "accept": [],
+      "explanation": "The NIC may support wired Ethernet or wireless Wi-Fi."
+    },
+    {
+      "type": "id",
+      "question": "The general term for what carries data from one device to another, such as cables and radio waves. (Two words.)",
+      "answer": "Transmission media",
+      "accept": ["transmission medium"],
+      "explanation": "The types are twisted-pair cable, fiber-optic cable, and wireless media."
+    },
+    {
+      "type": "id",
+      "question": "The type of cable commonly used for Ethernet.",
+      "answer": "Twisted-pair",
+      "accept": ["twisted pair cable", "twisted pair cables"],
+      "explanation": "Twisted-pair cable is commonly used for Ethernet."
+    },
+    {
+      "type": "id",
+      "question": "The type of cable that transmits data using light.",
+      "answer": "Fiber-optic",
+      "accept": ["fiber optic cable", "fiber optics", "fiber", "fibre optic", "fibre optic cable"],
+      "explanation": "Fiber-optic cable transmits data using light."
+    },
+    {
+      "type": "id",
+      "question": "The transmission media that uses radio waves, such as Wi-Fi.",
+      "answer": "Wireless media",
+      "accept": ["wireless", "wireless medium"],
+      "explanation": "Wireless media uses radio waves instead of cables."
+    },
+    {
+      "type": "id",
+      "question": "A computer that provides services or resources to clients.",
+      "answer": "Server",
+      "accept": ["servers"],
+      "explanation": "Examples are a file server, web server, and email server."
+    },
+    {
+      "type": "mcq",
+      "question": "Which is an example of a server?",
+      "choices": ["Twisted-pair cable", "Access point", "Network card", "File server"],
+      "answer": 3,
+      "explanation": "The module lists the file server, web server, and email server."
+    },
+    {
+      "type": "id",
+      "question": "Devices that send or receive network data, such as laptops, smartphones, and printers. (Two words.)",
+      "answer": "End devices",
+      "accept": ["end device"],
+      "explanation": "Servers are also listed as end devices."
+    },
+    {
+      "type": "mcq",
+      "question": "Which of these is NOT listed as an end device?",
+      "choices": ["Switch", "Laptop", "Smartphone", "Printer"],
+      "answer": 0,
+      "explanation": "A switch connects devices. End devices send or receive the data."
+    },
+    {
+      "type": "id",
+      "question": "The component that connects a network to an ISP by converting signals.",
+      "answer": "Modem",
+      "accept": ["modems"],
+      "explanation": "The modem converts signals as required by the connection technology."
+    },
+    {
+      "type": "id",
+      "question": "The component that monitors and filters network traffic according to security rules.",
+      "answer": "Firewall",
+      "accept": ["firewalls", "fire wall"],
+      "explanation": "The firewall helps protect the network."
+    },
+    {
+      "type": "id",
+      "question": "The component that broadcasts incoming data to ALL of its ports.",
+      "answer": "Hub",
+      "accept": ["hubs", "network hub"],
+      "explanation": "A hub sends to every port; a switch sends to the right device."
+    },
+    {
+      "type": "id",
+      "question": "The component that allows wireless devices to connect to a network.",
+      "answer": "Wireless Access Point",
+      "accept": ["access point", "wap", "ap", "wireless access points"],
+      "explanation": "A Wireless Access Point lets wireless devices join the network."
+    },
+    {
+      "type": "id",
+      "question": "What does ISP stand for?",
+      "answer": "Internet Service Provider",
+      "accept": [],
+      "explanation": "The modem connects a network to the ISP."
+    },
+    {
+      "type": "mcq",
+      "question": "A home device that connects your local network to the internet is an example of a:",
+      "choices": ["Hub", "Router", "Server", "NIC"],
+      "answer": 1,
+      "explanation": "The module's example of a router is a home Wi-Fi router."
+    },
+    {
+      "type": "mcq",
+      "question": "When sending a message, which device forwards packets toward ANOTHER network?",
+      "choices": ["Switch", "NIC", "Router", "Hub"],
+      "answer": 2,
+      "explanation": "The switch works within the local network; the router forwards to another network."
+    },
+    {
+      "type": "mcq",
+      "question": "What is the correct order when sending a message over the internet?",
+      "choices": ["Computer → Router → NIC → Server → Switch", "NIC → Computer → Router → Switch → Server", "Computer → Switch → NIC → Server → Router", "Computer → NIC → Switch → Router → Server"],
+      "answer": 3,
+      "explanation": "After the server processes the request, the response travels back to your computer."
+    },
+    {
+      "type": "mcq",
+      "question": "Which is NOT listed as a reason network components are important?",
+      "choices": ["They remove the need for electricity", "They enable communication between devices", "They allow sharing of files and printers", "They help protect data through security devices"],
+      "answer": 0,
+      "explanation": "They also improve network organization and support communication in homes, schools, and businesses."
+    },
+    {
+      "type": "tf",
+      "question": "A NIC can support only wired Ethernet connections.",
+      "answer": false,
+      "explanation": "A NIC may support wired Ethernet or wireless Wi-Fi."
+    },
+    {
+      "type": "tf",
+      "question": "Network components include both hardware and software elements.",
+      "answer": true,
+      "explanation": "Network components are the hardware and software elements that make communication possible."
+    },
+    {
+      "type": "tf",
+      "question": "A router connects different networks.",
+      "answer": true,
+      "explanation": "It forwards data packets toward their destination."
+    },
+    {
+      "type": "tf",
+      "question": "A switch is mainly used to connect a network to an Internet Service Provider.",
+      "answer": false,
+      "explanation": "That is the modem. A switch connects devices within the same LAN."
+    },
+    {
+      "type": "tf",
+      "question": "Fiber-optic cable transmits data using light.",
+      "answer": true,
+      "explanation": "Wireless media uses radio waves instead."
+    },
+    {
+      "type": "tf",
+      "question": "Wi-Fi uses light pulses through a cable to send data.",
+      "answer": false,
+      "explanation": "Wi-Fi is wireless media and uses radio waves."
+    },
+    {
+      "type": "tf",
+      "question": "A firewall filters network traffic according to security rules.",
+      "answer": true,
+      "explanation": "It monitors the traffic as well."
+    },
+    {
+      "type": "tf",
+      "question": "A client provides services and resources to servers.",
+      "answer": false,
+      "explanation": "It is the reverse. Servers provide services to clients."
+    },
+    {
+      "type": "tf",
+      "question": "A server is also listed as an end device.",
+      "answer": true,
+      "explanation": "The listed end devices are laptop, desktop computer, smartphone, printer, and server."
+    },
+    {
+      "type": "tf",
+      "question": "A modem broadcasts incoming data to all its ports.",
+      "answer": false,
+      "explanation": "That is a hub. A modem converts signals to connect a network to an ISP."
+    },
+    {
+      "type": "tf",
+      "question": "A Wireless Access Point allows wireless devices to connect to a network.",
+      "answer": true,
+      "explanation": "Phones and laptops can join the network through it."
+    },
+    {
+      "type": "tf",
+      "question": "Twisted-pair cable is a type of wireless media.",
+      "answer": false,
+      "explanation": "Twisted-pair is a cable, commonly used for Ethernet."
+    },
+    {
+      "type": "tf",
+      "question": "Network components allow the sharing of files, printers, and internet access.",
+      "answer": true,
+      "explanation": "This is one of the reasons they are important."
+    },
+    {
+      "type": "tf",
+      "question": "When sending a message, the router receives the data before the NIC does.",
+      "answer": false,
+      "explanation": "The NIC sends the data first, then the switch forwards it, then the router."
     }
   ]
 }

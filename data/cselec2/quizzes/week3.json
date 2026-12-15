@@ -134,6 +134,258 @@
       "choices": ["RAM into secondary storage", "Secondary storage into RAM", "Cache into registers", "Registers into cache"],
       "answer": 1,
       "explanation": "Programs are loaded from secondary storage (SSD/HDD) into RAM before the CPU works with them."
+    },
+    {
+      "type": "id",
+      "question": "The arrangement of storage levels according to speed, capacity, cost per bit, and proximity to the CPU. (Two words.)",
+      "answer": "Memory hierarchy",
+      "accept": ["the memory hierarchy"],
+      "explanation": "It goes from the fastest and smallest storage near the CPU to larger, slower storage."
+    },
+    {
+      "type": "id",
+      "question": "Very small, high-speed storage locations found INSIDE the processor.",
+      "answer": "CPU registers",
+      "accept": ["registers", "register", "cpu register"],
+      "explanation": "Registers hold data, addresses, instructions, and intermediate results."
+    },
+    {
+      "type": "id",
+      "question": "The register that holds the address of the NEXT instruction to be fetched.",
+      "answer": "Program Counter",
+      "accept": ["pc", "program counter (pc)"],
+      "explanation": "PC = next instruction. IR = current instruction."
+    },
+    {
+      "type": "id",
+      "question": "The register that holds the instruction CURRENTLY being decoded or executed.",
+      "answer": "Instruction Register",
+      "accept": ["ir", "instruction register (ir)"],
+      "explanation": "IR = current instruction. PC = next instruction."
+    },
+    {
+      "type": "id",
+      "question": "The register that stores intermediate arithmetic or logical results in some CPU designs.",
+      "answer": "Accumulator",
+      "accept": ["acc", "accumulator (acc)"],
+      "explanation": "The accumulator is abbreviated ACC."
+    },
+    {
+      "type": "mcq",
+      "question": "Which registers hold data values and temporary results used by instructions?",
+      "choices": ["Program Counter", "Memory Address Register", "Instruction Register", "General-Purpose Registers"],
+      "answer": 3,
+      "explanation": "General-purpose registers hold data values and temporary results."
+    },
+    {
+      "type": "mcq",
+      "question": "Which is NOT one of the reasons registers are important?",
+      "choices": ["They keep files when the power is off", "They give immediate access to needed values", "They hold operands and results during execution", "They reduce access to slower memory"],
+      "answer": 0,
+      "explanation": "Keeping files with the power off is the job of secondary storage."
+    },
+    {
+      "type": "mcq",
+      "question": "In ADD R3, R1, R2, where is the result stored?",
+      "choices": ["R1", "R3", "R2", "RAM"],
+      "answer": 1,
+      "explanation": "In the module's example, R1 holds 8, R2 holds 5, and R3 holds the sum, 13."
+    },
+    {
+      "type": "id",
+      "question": "A small, high-speed memory in or near the CPU that stores copies of data likely to be used again soon.",
+      "answer": "Cache memory",
+      "accept": ["cache", "the cache"],
+      "explanation": "Cache reduces the time the CPU spends waiting for main memory."
+    },
+    {
+      "type": "id",
+      "question": "The term for when the requested data IS already in the cache. (Two words.)",
+      "answer": "Cache hit",
+      "accept": ["hit"],
+      "explanation": "On a cache hit, the CPU gets the data quickly."
+    },
+    {
+      "type": "id",
+      "question": "The term for when the requested data is NOT in the cache. (Two words.)",
+      "answer": "Cache miss",
+      "accept": ["miss"],
+      "explanation": "On a cache miss, the data is obtained from a lower level, commonly main memory."
+    },
+    {
+      "type": "mcq",
+      "question": "Compared with L1 cache, L2 cache is usually:",
+      "choices": ["Smaller but faster", "Larger and faster", "Larger but slower", "Smaller and slower"],
+      "answer": 2,
+      "explanation": "As cache levels go up in number, they usually get larger and slower."
+    },
+    {
+      "type": "mcq",
+      "question": "Which cache level may be divided into instruction and data caches?",
+      "choices": ["L2", "L3", "None of the cache levels", "L1"],
+      "answer": 3,
+      "explanation": "L1 is closest to the CPU core and may be split into instruction and data caches."
+    },
+    {
+      "type": "id",
+      "question": "The type of locality where RECENTLY accessed data is likely to be accessed again soon.",
+      "answer": "Temporal locality",
+      "accept": ["temporal"],
+      "explanation": "Temporal = time. Example: a loop counter."
+    },
+    {
+      "type": "id",
+      "question": "The type of locality where data NEAR a recently accessed location is likely to be accessed soon.",
+      "answer": "Spatial locality",
+      "accept": ["spatial"],
+      "explanation": "Spatial = space. Example: consecutive elements of an array."
+    },
+    {
+      "type": "id",
+      "question": "The primary memory directly accessible by the CPU, which usually refers to RAM. (Two words.)",
+      "answer": "Main memory",
+      "accept": ["primary memory", "the main memory"],
+      "explanation": "Main memory holds programs and data that are currently in use."
+    },
+    {
+      "type": "id",
+      "question": "The characteristic of RAM that means it loses its contents when power is turned off.",
+      "answer": "Volatile",
+      "accept": ["volatility"],
+      "explanation": "SSD and HDD storage keeps its contents without power."
+    },
+    {
+      "type": "id",
+      "question": "What does DRAM stand for?",
+      "answer": "Dynamic RAM",
+      "accept": ["dynamic random access memory"],
+      "explanation": "DRAM is commonly used as main system memory."
+    },
+    {
+      "type": "id",
+      "question": "What does SRAM stand for?",
+      "answer": "Static RAM",
+      "accept": ["static random access memory"],
+      "explanation": "SRAM is commonly used for cache."
+    },
+    {
+      "type": "mcq",
+      "question": "SRAM stores each bit using:",
+      "choices": ["A flip-flop circuit", "A capacitor and transistor", "A magnetic disk", "A laser beam"],
+      "answer": 0,
+      "explanation": "SRAM uses a flip-flop circuit, so it does not need periodic refreshing."
+    },
+    {
+      "type": "tf",
+      "question": "DRAM must be refreshed periodically.",
+      "answer": true,
+      "explanation": "DRAM uses a capacitor and transistor arrangement, so it needs periodic refreshing."
+    },
+    {
+      "type": "tf",
+      "question": "SRAM is cheaper and denser than DRAM.",
+      "answer": false,
+      "explanation": "SRAM is faster, but more expensive and less dense than DRAM."
+    },
+    {
+      "type": "mcq",
+      "question": "Which of these is secondary storage?",
+      "choices": ["DRAM", "SSD", "L2 cache", "Program Counter"],
+      "answer": 1,
+      "explanation": "An SSD or HDD keeps files and programs even when the computer is off."
+    },
+    {
+      "type": "mcq",
+      "question": "What is the correct order when the CPU looks for data?",
+      "choices": ["Main memory → Cache → Registers", "Cache → Registers → Main memory", "Registers → Cache → Main memory", "Registers → Main memory → Cache"],
+      "answer": 2,
+      "explanation": "The CPU checks registers first, then cache, then goes to main memory."
+    },
+    {
+      "type": "mcq",
+      "question": "While you are editing a document, where are the application and the active document data held?",
+      "choices": ["Only in the SSD", "Only in the CPU registers", "The power supply", "RAM"],
+      "answer": 3,
+      "explanation": "While editing, they are held in RAM. Saving writes the document to persistent storage."
+    },
+    {
+      "type": "mcq",
+      "question": "The memory arrangement allows the computer to balance:",
+      "choices": ["Speed, storage capacity, and cost", "Color, sound, and video", "Input, output, and printing", "Users, files, and folders"],
+      "answer": 0,
+      "explanation": "Fast memory is small and costly, while large storage is slower and cheaper per bit."
+    },
+    {
+      "type": "tf",
+      "question": "CPU registers are located inside the processor.",
+      "answer": true,
+      "explanation": "That is why the CPU can access them extremely quickly."
+    },
+    {
+      "type": "tf",
+      "question": "CPU registers have a larger capacity than RAM.",
+      "answer": false,
+      "explanation": "Registers have a very small capacity. RAM is much larger."
+    },
+    {
+      "type": "tf",
+      "question": "Moving up the memory hierarchy toward the CPU generally means faster access.",
+      "answer": true,
+      "explanation": "It also means smaller capacity."
+    },
+    {
+      "type": "tf",
+      "question": "The Program Counter holds the instruction currently being executed.",
+      "answer": false,
+      "explanation": "That is the Instruction Register. The PC holds the address of the next instruction."
+    },
+    {
+      "type": "tf",
+      "question": "The Memory Address Register holds the data being transferred to or from memory.",
+      "answer": false,
+      "explanation": "That is the MDR. The MAR holds the address of the memory location."
+    },
+    {
+      "type": "tf",
+      "question": "Cache memory stores copies of data that the CPU is likely to use again soon.",
+      "answer": true,
+      "explanation": "This reduces the time spent waiting for main memory."
+    },
+    {
+      "type": "tf",
+      "question": "A cache hit means the data must be fetched from main memory.",
+      "answer": false,
+      "explanation": "That is a cache miss. On a cache hit, the data is already in the cache."
+    },
+    {
+      "type": "tf",
+      "question": "L3 cache is commonly shared among multiple CPU cores.",
+      "answer": true,
+      "explanation": "It is often larger than L1 and L2, but slower."
+    },
+    {
+      "type": "tf",
+      "question": "L1 cache is usually the largest and slowest cache level.",
+      "answer": false,
+      "explanation": "L1 is usually the smallest and fastest."
+    },
+    {
+      "type": "tf",
+      "question": "Processing consecutive elements of an array is an example of spatial locality.",
+      "answer": true,
+      "explanation": "Spatial locality is about data that is near a recently accessed location."
+    },
+    {
+      "type": "tf",
+      "question": "An SSD or HDD keeps files even when the computer is turned off.",
+      "answer": true,
+      "explanation": "Secondary storage is persistent, unlike ordinary RAM."
+    },
+    {
+      "type": "tf",
+      "question": "SRAM is commonly used as main system memory, while DRAM is used for cache.",
+      "answer": false,
+      "explanation": "It is the reverse. DRAM is used as main memory and SRAM for cache."
     }
   ]
 }

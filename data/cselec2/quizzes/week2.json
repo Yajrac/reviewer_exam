@@ -128,6 +128,259 @@
       "question": "A computer with powerful individual components will always perform well, even if they are improperly integrated.",
       "answer": false,
       "explanation": "Powerful parts may still perform poorly if they are incompatible or improperly integrated."
+    },
+    {
+      "type": "id",
+      "question": "The component that executes instructions and processes data. (Abbreviation or full name.)",
+      "answer": "CPU",
+      "accept": ["central processing unit"],
+      "explanation": "CPU stands for Central Processing Unit."
+    },
+    {
+      "type": "id",
+      "question": "The component that provides connections between the major components.",
+      "answer": "Motherboard",
+      "accept": ["mother board", "the motherboard"],
+      "explanation": "The motherboard connects the CPU, RAM, storage, and other parts."
+    },
+    {
+      "type": "id",
+      "question": "The component that temporarily holds programs and data currently in use. (Abbreviation or full name.)",
+      "answer": "RAM",
+      "accept": ["random access memory"],
+      "explanation": "RAM stands for Random Access Memory."
+    },
+    {
+      "type": "id",
+      "question": "The component that processes graphics and visual information. (Abbreviation or full name.)",
+      "answer": "GPU",
+      "accept": ["graphics processing unit"],
+      "explanation": "GPU stands for Graphics Processing Unit."
+    },
+    {
+      "type": "id",
+      "question": "The component that provides electrical power to the other components.",
+      "answer": "Power Supply",
+      "accept": ["psu", "power supply unit", "power supply (psu)"],
+      "explanation": "The power supply is also called the PSU."
+    },
+    {
+      "type": "mcq",
+      "question": "Which component stores programs, files, and the operating system?",
+      "choices": ["RAM", "SSD/HDD", "CPU", "GPU"],
+      "answer": 1,
+      "explanation": "The SSD or HDD is the storage device. RAM holds only what is currently in use."
+    },
+    {
+      "type": "mcq",
+      "question": "Which component manages hardware resources and software execution?",
+      "choices": ["Motherboard", "Power Supply", "Operating System", "GPU"],
+      "answer": 2,
+      "explanation": "The OS manages hardware resources and software execution."
+    },
+    {
+      "type": "id",
+      "question": "The bus that carries the actual data.",
+      "answer": "Data bus",
+      "accept": ["data", "the data bus"],
+      "explanation": "The three buses are the data bus, address bus, and control bus."
+    },
+    {
+      "type": "id",
+      "question": "The bus that identifies the location where data should be read or written.",
+      "answer": "Address bus",
+      "accept": ["address", "the address bus"],
+      "explanation": "Address means location."
+    },
+    {
+      "type": "id",
+      "question": "The bus that carries control and timing signals.",
+      "answer": "Control bus",
+      "accept": ["control", "the control bus"],
+      "explanation": "The control bus carries control and timing signals."
+    },
+    {
+      "type": "mcq",
+      "question": "Components communicate through system interconnections such as:",
+      "choices": ["Files, folders, and icons", "Pixels, frames, and colors", "Users, passwords, and accounts", "Buses, ports, and interfaces"],
+      "answer": 3,
+      "explanation": "Buses, ports, and interfaces are the system interconnections named in the module."
+    },
+    {
+      "type": "id",
+      "question": "The FIRST step of system integration, where the purpose of the computer is identified.",
+      "answer": "Planning",
+      "accept": ["plan"],
+      "explanation": "Examples of a purpose are gaming, office work, or a server."
+    },
+    {
+      "type": "id",
+      "question": "The SECOND step of system integration, where compatible hardware is chosen.",
+      "answer": "Component selection",
+      "accept": ["selection", "selecting components", "components selection"],
+      "explanation": "Example: the CPU must be supported by the motherboard's socket and chipset."
+    },
+    {
+      "type": "mcq",
+      "question": "Placing the CPU, RAM, storage, and GPU, then connecting power and data cables, belongs to which step?",
+      "choices": ["Installation and connection", "Planning", "Configuration", "Testing"],
+      "answer": 0,
+      "explanation": "Installation and connection is the third step."
+    },
+    {
+      "type": "id",
+      "question": "The step where BIOS/UEFI is set up, the OS is installed, and device drivers are configured.",
+      "answer": "Configuration",
+      "accept": ["configuring", "configure"],
+      "explanation": "Configuration is the fourth step, before testing."
+    },
+    {
+      "type": "id",
+      "question": "The LAST step of system integration, where you check if the system boots and detects all components.",
+      "answer": "Testing",
+      "accept": ["test"],
+      "explanation": "Testing checks that the system boots correctly, detects all components, and performs reliably."
+    },
+    {
+      "type": "mcq",
+      "question": "In the desktop example, which step comes FIRST?",
+      "choices": ["Install the operating system and drivers", "Install a compatible CPU into the motherboard", "Connect the monitor, keyboard, and mouse", "Connect the power supply"],
+      "answer": 1,
+      "explanation": "The order is CPU, RAM, SSD, power supply, monitor/keyboard/mouse, then the OS and drivers."
+    },
+    {
+      "type": "mcq",
+      "question": "In the desktop example, which step comes LAST?",
+      "choices": ["Install RAM into the memory slots", "Connect an SSD to the appropriate interface", "Install the operating system and necessary drivers", "Connect the monitor, keyboard, and mouse"],
+      "answer": 2,
+      "explanation": "The OS and drivers are installed after all the hardware is connected."
+    },
+    {
+      "type": "mcq",
+      "question": "When you turn on the computer, what initializes the hardware?",
+      "choices": ["The monitor and keyboard", "The GPU and SSD", "The application software", "The motherboard and firmware"],
+      "answer": 3,
+      "explanation": "After the hardware is initialized, the operating system loads."
+    },
+    {
+      "type": "id",
+      "question": "It describes how a computer system is DESIGNED and organized. (Two words.)",
+      "answer": "System architecture",
+      "accept": ["architecture", "systems architecture"],
+      "explanation": "Architecture is the design. Integration is making the design work in practice."
+    },
+    {
+      "type": "mcq",
+      "question": "\"Connecting the CPU, RAM, and storage and testing their compatibility\" is an example of:",
+      "choices": ["System integration", "System architecture", "System planning", "Memory hierarchy"],
+      "answer": 0,
+      "explanation": "Integration implements and verifies the relationships defined by the architecture."
+    },
+    {
+      "type": "tf",
+      "question": "System integration implements and verifies the relationships defined by the system architecture.",
+      "answer": true,
+      "explanation": "Architecture defines the structure and relationships; integration implements and verifies them."
+    },
+    {
+      "type": "id",
+      "question": "The benefit of system integration that REDUCES errors and hardware problems.",
+      "answer": "Reliability",
+      "accept": ["reliable"],
+      "explanation": "The five benefits are compatibility, performance, reliability, efficiency, and expandability."
+    },
+    {
+      "type": "id",
+      "question": "The benefit of system integration that helps components COMMUNICATE efficiently.",
+      "answer": "Performance",
+      "accept": [],
+      "explanation": "Performance helps components communicate efficiently."
+    },
+    {
+      "type": "mcq",
+      "question": "Which benefit allows resources such as memory and processing power to be used properly?",
+      "choices": ["Expandability", "Efficiency", "Compatibility", "Reliability"],
+      "answer": 1,
+      "explanation": "Efficiency is about using resources properly."
+    },
+    {
+      "type": "mcq",
+      "question": "Which three things does the module call essential for successful integration?",
+      "choices": ["Speed, color, and size", "Price, brand, and warranty", "Compatibility, configuration, and testing", "Planning, painting, and packaging"],
+      "answer": 2,
+      "explanation": "Compatibility, configuration, and testing are essential for successful integration."
+    },
+    {
+      "type": "tf",
+      "question": "System integration involves both hardware components and system software.",
+      "answer": true,
+      "explanation": "It connects both so they work as one complete, functional computer system."
+    },
+    {
+      "type": "tf",
+      "question": "RAM permanently stores files and the operating system.",
+      "answer": false,
+      "explanation": "RAM holds data temporarily. The SSD/HDD stores files, programs, and the OS."
+    },
+    {
+      "type": "tf",
+      "question": "The motherboard provides connections between the major components.",
+      "answer": true,
+      "explanation": "The motherboard, buses, and interfaces provide the communication pathways."
+    },
+    {
+      "type": "tf",
+      "question": "The address bus carries the actual data.",
+      "answer": false,
+      "explanation": "The data bus carries the actual data. The address bus identifies the location."
+    },
+    {
+      "type": "tf",
+      "question": "The control bus carries control and timing signals.",
+      "answer": true,
+      "explanation": "The three buses are data, address, and control."
+    },
+    {
+      "type": "tf",
+      "question": "Testing is the first step of system integration.",
+      "answer": false,
+      "explanation": "Planning is the first step. Testing is the last."
+    },
+    {
+      "type": "tf",
+      "question": "Configuration includes setting up BIOS/UEFI and installing the operating system.",
+      "answer": true,
+      "explanation": "It also includes configuring the device drivers."
+    },
+    {
+      "type": "tf",
+      "question": "The GPU provides electrical power to the components.",
+      "answer": false,
+      "explanation": "The power supply (PSU) provides power. The GPU processes graphics."
+    },
+    {
+      "type": "tf",
+      "question": "System architecture describes how a computer system is designed and organized.",
+      "answer": true,
+      "explanation": "Architecture is the design; integration makes it work in practice."
+    },
+    {
+      "type": "tf",
+      "question": "System architecture and system integration mean exactly the same thing.",
+      "answer": false,
+      "explanation": "They are related but different concepts."
+    },
+    {
+      "type": "tf",
+      "question": "System integration makes it easier to add new devices or upgrade hardware.",
+      "answer": true,
+      "explanation": "This benefit is called expandability."
+    },
+    {
+      "type": "tf",
+      "question": "Any CPU will work with any motherboard.",
+      "answer": false,
+      "explanation": "The CPU must be supported by the motherboard's socket and chipset."
     }
   ]
 }

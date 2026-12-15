@@ -21,7 +21,8 @@ const app = document.getElementById("app");
 const nav = document.getElementById("nav");
 const sidebar = document.getElementById("sidebar");
 
-// Mock exam time limit: seconds allowed per question.
+// Mock exam: how many random questions per take, and seconds allowed per question.
+const MOCK_QUESTION_COUNT = 50;
 const MOCK_SECONDS_PER_QUESTION = 60;
 
 // Inline style that switches the accent color to the subject color.
@@ -272,12 +273,13 @@ async function viewQuiz(subject, week) {
 
 async function viewMock(subject) {
   const questions = await getAllQuestions(subject);
-  const timeLimit = questions.length * MOCK_SECONDS_PER_QUESTION;
+  const count = Math.min(MOCK_QUESTION_COUNT, questions.length);
+  const timeLimit = count * MOCK_SECONDS_PER_QUESTION;
   app.innerHTML = `
     <div class="eyebrow">${escapeHtml(subject.code)} · Mock Exam</div>
     <h1>${escapeHtml(subject.name)} — Mock Exam</h1>
     <div class="card">
-      <p><strong>${questions.length} questions</strong> from ${subject.weeks.length === 1 ? `Week ${subject.weeks[0].week}` : `Week ${subject.weeks[0].week} to Week ${subject.weeks[subject.weeks.length - 1].week}`}, shuffled.</p>
+      <p><strong>${count} random questions</strong> out of ${questions.length} from ${subject.weeks.length === 1 ? `Week ${subject.weeks[0].week}` : `Week ${subject.weeks[0].week} to Week ${subject.weeks[subject.weeks.length - 1].week}`}. You get a different set every take.</p>
       <p><strong>⏱ Time limit: ${Math.round(timeLimit / 60)} minutes</strong> (${MOCK_SECONDS_PER_QUESTION} seconds per question). The timer starts when you press Start.</p>
       <p class="muted">Just like a real exam, you get no feedback while answering. If time runs out, the exam ends and unanswered questions count as wrong. Your score and a full review appear at the end.</p>
       <div class="actions"><button class="btn" id="startMock">Start Mock Exam</button></div>
@@ -290,6 +292,7 @@ async function viewMock(subject) {
       questions,
       instant: false,
       timeLimit,
+      limit: count,
       backHref: "#/",
       backLabel: "Back to home",
       onFinish: (result) => {
