@@ -16,6 +16,7 @@ import { runChallenge, stopChallenge, getHighScore, CHALLENGE_SECONDS, CHALLENGE
 import { escapeHtml, getBest, saveBest, badgeHtml } from "./utils.js";
 import { isSoundOn, setSoundOn, play } from "./sound.js";
 import { search, terms, snippet, highlight, highlightIn } from "./search.js";
+import { initOffline, renderOfflineCard } from "./offline.js";
 
 const app = document.getElementById("app");
 const nav = document.getElementById("nav");
@@ -159,7 +160,10 @@ async function viewHome() {
           </div>`
         )
         .join("")}
-    </div>`;
+    </div>
+
+    <div class="card offline-card" id="offlineCard"></div>`;
+  renderOfflineCard();
 }
 
 // focus = { section, query }: scroll to a section and highlight the search words.
@@ -405,6 +409,15 @@ async function route() {
     viewNotFound();
   } catch (err) {
     console.error(err);
+    if (!navigator.onLine) {
+      app.innerHTML = `
+        <div class="card">
+          <h2>You’re offline 📡</h2>
+          <p class="muted">This page isn’t saved on this device yet. Connect to the internet, then press <strong>Download for offline</strong> on the home page so everything works next time.</p>
+          <div class="actions"><a class="btn" href="#/">Go home</a></div>
+        </div>`;
+      return;
+    }
     app.innerHTML = `
       <div class="card">
         <h2>Couldn’t load the data 😕</h2>
@@ -486,3 +499,4 @@ document.addEventListener("keydown", (e) => {
 });
 window.addEventListener("hashchange", route);
 route();
+initOffline();

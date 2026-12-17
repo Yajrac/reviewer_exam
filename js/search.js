@@ -43,6 +43,7 @@ export function getIndex() {
       }
       return entries;
     })();
+    indexPromise.catch(() => (indexPromise = null)); // failed (e.g. offline): retry next time
   }
   return indexPromise;
 }

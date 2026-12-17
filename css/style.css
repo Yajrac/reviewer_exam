@@ -340,6 +340,11 @@ a.icon-btn { display: grid; place-items: center; }
 
 .small { font-size: .85rem; }
 
+/* "Use it offline" card (home page) */
+.offline-card { margin-top: 18px; }
+.offline-card .actions:empty { display: none; }
+.offline-card .small { margin: 14px 0 0; }
+
 /* Progress meter (home page) */
 .meter {
   height: 10px;
