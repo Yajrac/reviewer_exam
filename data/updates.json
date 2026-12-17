@@ -1,0 +1,10 @@
+{
+  "version": "2026-12-17",
+  "title": "What’s new",
+  "items": [
+    { "icon": "📥", "text": "**Use it offline.** Download everything once, then review without internet." },
+    { "icon": "📱", "text": "**Install it as an app** on your phone or laptop. Look for the card at the bottom of the home page." },
+    { "icon": "📝", "text": "**429 questions**, with a lot more identification and true or false." },
+    { "icon": "🎲", "text": "**Mock exams** now give you 50 random questions, different every take." }
+  ]
+}

@@ -340,6 +340,23 @@ a.icon-btn { display: grid; place-items: center; }
 
 .small { font-size: .85rem; }
 
+/* "What's new" pop-up (js/whatsnew.js) */
+.whatsnew {
+  width: min(440px, calc(100vw - 32px));
+  padding: 24px;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, .3);
+  animation: fade-in .25s ease;
+}
+.whatsnew::backdrop { background: rgba(0, 0, 0, .5); }
+.whatsnew ul { list-style: none; padding: 0; margin: 14px 0 20px; display: grid; gap: 12px; }
+.whatsnew li { display: flex; gap: 12px; }
+.whatsnew-icon { flex-shrink: 0; font-size: 1.2rem; line-height: 1.35; }
+.whatsnew .btn { width: 100%; }
+
 /* "Use it offline" card (home page) */
 .offline-card { margin-top: 18px; }
 .offline-card .actions:empty { display: none; }

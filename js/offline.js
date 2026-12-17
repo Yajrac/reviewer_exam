@@ -21,6 +21,7 @@ const APP_FILES = [
   "js/sound.js",
   "js/theme.js",
   "js/utils.js",
+  "js/whatsnew.js",
   "fonts/inter.woff2",
   "fonts/jetbrains-mono.woff2",
   "fonts/plus-jakarta-sans.woff2",
@@ -29,6 +30,7 @@ const APP_FILES = [
   "icons/icon-512.png",
   "icons/icon-maskable-512.png",
   "data/subjects.json",
+  "data/updates.json",
 ];
 
 const supported = "serviceWorker" in navigator && "caches" in window;

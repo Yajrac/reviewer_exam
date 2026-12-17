@@ -17,6 +17,7 @@ import { escapeHtml, getBest, saveBest, badgeHtml } from "./utils.js";
 import { isSoundOn, setSoundOn, play } from "./sound.js";
 import { search, terms, snippet, highlight, highlightIn } from "./search.js";
 import { initOffline, renderOfflineCard } from "./offline.js";
+import { initWhatsNew } from "./whatsnew.js";
 
 const app = document.getElementById("app");
 const nav = document.getElementById("nav");
@@ -500,3 +501,4 @@ document.addEventListener("keydown", (e) => {
 window.addEventListener("hashchange", route);
 route();
 initOffline();
+initWhatsNew();
