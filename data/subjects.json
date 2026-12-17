@@ -57,10 +57,16 @@
     {
       "id": "ai",
       "code": "AI",
-      "name": "Intelligent Agents & Environments",
+      "name": "Intelligent Systems & Agents",
       "icon": "🤖",
       "color": "#0b7a75",
       "weeks": [
+        {
+          "week": 1,
+          "title": "Introduction to Intelligent Systems",
+          "lesson": "data/ai/lessons/week1.json",
+          "quiz": "data/ai/quizzes/week1.json"
+        },
         {
           "week": 2,
           "title": "Intelligent Agents and Their Environments",

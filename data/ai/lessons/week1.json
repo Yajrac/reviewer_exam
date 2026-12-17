@@ -1,0 +1,163 @@
+{
+  "title": "Introduction to Intelligent Systems",
+  "sections": [
+    {
+      "heading": "What is an Intelligent System?",
+      "blocks": [
+        { "type": "p", "text": "An **Intelligent System** is a computer-based system that can **collect information, process data, learn from available information, and make decisions or recommendations** to solve a particular problem." },
+        { "type": "p", "text": "Ordinary programs follow only fixed instructions. Some intelligent systems can **adjust their responses** based on new information or previous experiences." },
+        { "type": "table", "head": ["Example", "What it does"], "rows": [
+          ["Facial Recognition", "Analyzes a person's facial features to decide whether they are authorized to access a device"],
+          ["Recommendation Systems", "Study user activity and suggest products, movies, or other content"],
+          ["Medical Decision Support", "Analyzes medical information and helps healthcare professionals identify possible health conditions"],
+          ["Autonomous Vehicles", "Use sensors and computing algorithms to understand the surroundings and make driving decisions"]
+        ] }
+      ]
+    },
+    {
+      "heading": "Intelligent Systems vs. Traditional Computer Systems",
+      "blocks": [
+        { "type": "table", "head": ["Traditional Computer System", "Intelligent System"], "rows": [
+          ["Follows **predefined instructions**", "Can use **knowledge, data, or learned patterns** to make decisions"],
+          ["Usually produces expected outputs from programmed rules", "May produce **predictions or recommendations** based on available information"],
+          ["Does not necessarily learn from experience", "May **improve** through learning mechanisms"],
+          ["Example: basic calculator", "Example: AI-powered handwriting recognition"]
+        ] }
+      ]
+    },
+    {
+      "heading": "Characteristics of Intelligent Systems",
+      "blocks": [
+        { "type": "table", "head": ["Characteristic", "The ability to…"], "rows": [
+          ["Perception", "**Receive and interpret** information from the environment"],
+          ["Learning", "Identify **patterns** and **improve** performance using data or experience"],
+          ["Reasoning", "Process information and **reach conclusions**"],
+          ["Decision-Making", "**Select an action** based on available information"],
+          ["Adaptability", "**Adjust its behavior** when information or conditions change"],
+          ["Problem-Solving", "Identify **solutions** to a given problem"]
+        ] },
+        { "type": "tip", "text": "Remember **P-L-R-D-A-P**: Perception, Learning, Reasoning, Decision-Making, Adaptability, Problem-Solving." }
+      ]
+    },
+    {
+      "heading": "Foundations and Related Technologies",
+      "blocks": [
+        { "type": "table", "head": ["Technology", "Meaning", "Example"], "rows": [
+          ["Artificial Intelligence (AI)", "Field of computer science that creates systems able to do tasks that normally require **human intelligence**", "AI chatbot that understands a question and generates a response"],
+          ["Machine Learning (ML)", "Branch of AI that lets computers **learn patterns from data** instead of relying only on manually written instructions", "Email system that learns to identify spam from labeled emails"],
+          ["Deep Learning (DL)", "Specialized area of ML that uses **artificial neural networks with multiple layers**", "System that identifies objects in photographs"],
+          ["Expert Systems", "Programs that solve problems in a **specific field** using **stored knowledge and predefined rules**", "Troubleshooting system for computer hardware problems"],
+          ["Natural Language Processing (NLP)", "Field of AI that lets computers process, understand, and generate **human language**", "—"],
+          ["Computer Vision", "Lets computers analyze and understand **images and videos**", "Checking a rice plant photo for signs of disease"]
+        ] }
+      ]
+    },
+    {
+      "heading": "Relationship Between AI, ML, and DL",
+      "blocks": [
+        { "type": "flow", "steps": ["Artificial Intelligence (broad field)", "Machine Learning (under AI)", "Deep Learning (under ML)"] },
+        { "type": "tip", "text": "All **Deep Learning** belongs to Machine Learning, and **Machine Learning** belongs to AI, but **not all AI systems** use Machine Learning or Deep Learning." }
+      ]
+    },
+    {
+      "heading": "Major Components of an Intelligent System",
+      "blocks": [
+        { "type": "p", "text": "The examples below follow one system that checks **rice plants** for disease." },
+        { "type": "table", "head": ["Component", "What it does", "Rice plant example"], "rows": [
+          ["1. Input / Data Collection", "**Receives information** from users, sensors, databases, cameras, or other sources", "A farmer uploads a photo of a rice plant"],
+          ["2. Knowledge Base / Data Storage", "**Stores** facts, rules, and knowledge the system can use", "Database of rice diseases, symptoms, and treatments"],
+          ["3. Processing / Inference Engine", "**Analyzes** information by applying rules, algorithms, or learned models", "Compares the photo with patterns learned from training data"],
+          ["4. Decision-Making Component", "**Selects** a result or action: a prediction, recommendation, classification, or automated action", "Predicts that the plant may have a particular disease"],
+          ["5. Output / User Interface", "**Presents** the result to the user in a readable format", "Displays the possible disease and recommended next steps"],
+          ["6. Feedback / Learning Mechanism", "Uses feedback or new data to **improve** performance", "An agricultural expert confirms or corrects the prediction"]
+        ] },
+        { "type": "tip", "text": "The **quality of the input** matters: incorrect or incomplete information can affect the system's output." }
+      ]
+    },
+    {
+      "heading": "How an Intelligent System Works",
+      "blocks": [
+        { "type": "flow", "steps": ["Input", "Processing", "Decision-Making", "Output", "Feedback"] },
+        { "type": "table", "head": ["Step", "What happens"], "rows": [
+          ["1. Input", "User provides data or the system collects information"],
+          ["2. Processing", "The system analyzes information using rules or models"],
+          ["3. Decision-Making", "The system determines an appropriate result"],
+          ["4. Output", "The result or recommendation is presented"],
+          ["5. Feedback", "New information may help improve future performance"]
+        ] },
+        { "type": "p", "text": "In the slide's diagram, the **Inference Engine** takes input from the **environment**, works with the **Knowledge Base**, and produces the **output**. **Learning** updates the Knowledge Base." }
+      ]
+    },
+    {
+      "heading": "Example: Student Performance Monitoring System",
+      "blocks": [
+        { "type": "table", "head": ["Part", "In the school system"], "rows": [
+          ["Input", "Students' grades, attendance, and quiz results"],
+          ["Knowledge Base", "Academic records and performance indicators"],
+          ["Processing", "Analyzes the student's academic performance"],
+          ["Decision-Making", "Identifies students who may be at risk of failing"],
+          ["Output", "A report or warning to the instructor"],
+          ["Feedback", "The instructor updates the student's progress after providing assistance"]
+        ] }
+      ]
+    },
+    {
+      "heading": "Types of Intelligent Systems",
+      "blocks": [
+        { "type": "p", "text": "Intelligent systems can be classified based on how they **process information, use knowledge, and perform tasks**." },
+        { "type": "table", "head": ["Type", "How it works", "Example"], "rows": [
+          ["Rule-Based", "Produces a result from a **programmed condition**; does not automatically learn from previous results", "Temperature checker (below)"],
+          ["Learning-Based", "Uses **data** to identify patterns and make predictions, using Machine Learning algorithms", "Email filter that learns to identify spam"],
+          ["Knowledge-Based", "Uses **stored facts, rules, and information** to answer questions in a particular field", "Computer troubleshooting system that recommends solutions"],
+          ["Autonomous", "Performs tasks with **limited human intervention**, based on its surroundings and objectives", "Warehouse robot that avoids obstacles while transporting items"]
+        ] },
+        { "type": "code", "text": "temperature = 39\n\nif temperature >= 38:\n    print(\"High temperature detected\")\nelse:\n    print(\"Normal temperature\")" },
+        { "type": "p", "text": "Since 39 is greater than or equal to 38, this prints **High temperature detected**." }
+      ]
+    },
+    {
+      "heading": "Real-World Applications",
+      "blocks": [
+        { "type": "table", "head": ["Field", "How intelligent systems help"], "rows": [
+          ["Agriculture", "Identify crop diseases, monitor soil conditions, and guide crop management"],
+          ["Healthcare", "Analyze medical images, organize patient information, and support medical decisions"],
+          ["Banking and Finance", "Identify unusual transactions and detect possible **fraud**"],
+          ["Transportation", "Analyze traffic conditions and help manage traffic flow"],
+          ["Education", "Recommend learning materials, monitor progress, and give personalized support"]
+        ] }
+      ]
+    },
+    {
+      "heading": "Advantages and Limitations",
+      "blocks": [
+        { "type": "table", "head": ["Advantage", "Meaning"], "rows": [
+          ["Faster Processing", "Processes large amounts of information faster than manual methods"],
+          ["Improved Accuracy", "Properly developed and tested systems can reduce certain human errors"],
+          ["Automation", "Performs repetitive tasks without constant human involvement"],
+          ["Better Decision Support", "Provides useful predictions and recommendations from available data"],
+          ["Availability", "Some systems can operate continuously, beyond human working hours"]
+        ] },
+        { "type": "table", "head": ["Limitation", "Meaning"], "rows": [
+          ["Data Dependency", "Poor-quality or incomplete data can produce unreliable results"],
+          ["High Development Cost", "May need specialized tools, computing resources, and technical experts"],
+          ["Limited Understanding", "May give an answer without fully understanding the real-world situation"],
+          ["Bias", "Incorrect or unbalanced training data may lead to unfair results"],
+          ["Security Risks", "May be exposed to data theft, unauthorized access, and other cyber threats"],
+          ["Human Dependency", "Important decisions may still require human knowledge, supervision, and verification"]
+        ] }
+      ]
+    },
+    {
+      "heading": "Ethical Issues in Intelligent Systems",
+      "blocks": [
+        { "type": "table", "head": ["Ethical issue", "Explanation", "Example"], "rows": [
+          ["Data Privacy", "Protecting **personal information** collected by the system", "An AI app collecting student records without proper authorization"],
+          ["Algorithmic Bias", "**Unfair results** caused by biased data or system design", "A recruitment system unfairly rejecting qualified applicants"],
+          ["Transparency", "Users should **understand how** a system uses information and produces results", "A system explaining its recommendations"],
+          ["Accountability", "Developers and organizations must **take responsibility** for outcomes", "Investigating incorrect AI-generated decisions"],
+          ["Human Oversight", "Important decisions should **not be left entirely to automated systems**", "An instructor reviews AI-assisted student evaluations"]
+        ] }
+      ]
+    }
+  ]
+}

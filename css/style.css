@@ -625,6 +625,7 @@ tr:nth-child(even) td { background: var(--surface-2); }
 .flow-arrow { color: var(--muted); }
 
 pre.code {
+  font-variant-ligatures: none; /* show >= as typed */
   font-family: var(--font-mono);
   background: #1b1d23;
   color: #e9ecf5;

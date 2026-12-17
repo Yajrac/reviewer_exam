@@ -1,0 +1,418 @@
+{
+  "title": "Week 1 Quiz — Introduction to Intelligent Systems",
+  "questions": [
+    {
+      "type": "mcq",
+      "question": "Which best describes an Intelligent System?",
+      "choices": ["A computer-based system that collects information, processes data, learns, and makes decisions or recommendations", "A machine that only stores files permanently", "A program that can follow only fixed instructions", "A computer with the fastest processor"],
+      "answer": 0,
+      "explanation": "It uses these abilities to solve a particular problem."
+    },
+    {
+      "type": "mcq",
+      "question": "A system studies user activity and suggests movies or products. Which example is this?",
+      "choices": ["Facial Recognition", "Recommendation System", "Medical Decision Support", "Autonomous Vehicle"],
+      "answer": 1,
+      "explanation": "Recommendation systems suggest content based on user interests."
+    },
+    {
+      "type": "mcq",
+      "question": "Which is an example of a TRADITIONAL computer system?",
+      "choices": ["AI-powered handwriting recognition", "Facial recognition", "Basic calculator", "Autonomous vehicle"],
+      "answer": 2,
+      "explanation": "A basic calculator follows predefined instructions."
+    },
+    {
+      "type": "mcq",
+      "question": "Compared with a traditional system, an intelligent system:",
+      "choices": ["Can only follow predefined instructions", "Never makes predictions", "Does not use data", "May improve through learning mechanisms"],
+      "answer": 3,
+      "explanation": "It can use knowledge, data, or learned patterns to make decisions."
+    },
+    {
+      "type": "mcq",
+      "question": "An AI chatbot that understands a question and generates a response is the module's example of:",
+      "choices": ["Artificial Intelligence", "Computer Vision", "Expert System", "Deep Learning"],
+      "answer": 0,
+      "explanation": "AI creates systems that do tasks normally requiring human intelligence."
+    },
+    {
+      "type": "mcq",
+      "question": "A system that identifies objects in photographs is the module's example of:",
+      "choices": ["Expert System", "Deep Learning", "Data Privacy", "Natural Language Processing"],
+      "answer": 1,
+      "explanation": "Deep Learning uses neural networks with multiple layers to process complex information."
+    },
+    {
+      "type": "mcq",
+      "question": "A system checks an uploaded image for signs of rice plant disease. Which technology analyzes the image?",
+      "choices": ["Natural Language Processing", "Expert System", "Computer Vision", "Data storage"],
+      "answer": 2,
+      "explanation": "Computer Vision lets computers analyze images and videos."
+    },
+    {
+      "type": "mcq",
+      "question": "A troubleshooting system finds hardware problems from symptoms entered by a technician, using stored knowledge and rules. This is an:",
+      "choices": ["Artificial neural network", "Autonomous vehicle", "Email filter", "Expert System"],
+      "answer": 3,
+      "explanation": "Expert systems solve problems in a specific field using stored knowledge and predefined rules."
+    },
+    {
+      "type": "mcq",
+      "question": "Which statement about AI, ML, and DL is correct?",
+      "choices": ["Machine Learning belongs to Artificial Intelligence", "Artificial Intelligence belongs to Deep Learning", "All AI systems use Deep Learning", "Machine Learning belongs to Deep Learning"],
+      "answer": 0,
+      "explanation": "DL is under ML, and ML is under AI. Not all AI systems use ML or DL."
+    },
+    {
+      "type": "mcq",
+      "question": "What is the correct order of how an intelligent system works?",
+      "choices": ["Processing → Input → Output → Decision-Making → Feedback", "Input → Processing → Decision-Making → Output → Feedback", "Input → Output → Processing → Feedback → Decision-Making", "Feedback → Output → Input → Decision-Making → Processing"],
+      "answer": 1,
+      "explanation": "The system receives data, analyzes it, determines a result, presents it, then uses feedback."
+    },
+    {
+      "type": "mcq",
+      "question": "In the rice plant example, what is the INPUT?",
+      "choices": ["The system displays the possible disease", "An agricultural expert corrects the prediction", "A farmer uploads a photograph of a rice plant", "A database of rice plant diseases"],
+      "answer": 2,
+      "explanation": "The input component receives information from users, sensors, databases, or cameras."
+    },
+    {
+      "type": "mcq",
+      "question": "In the rice plant example, an agricultural expert confirms or corrects the prediction. Which component is this?",
+      "choices": ["Input / Data Collection", "Knowledge Base", "Output / User Interface", "Feedback / Learning Mechanism"],
+      "answer": 3,
+      "explanation": "Feedback helps improve the system's performance."
+    },
+    {
+      "type": "mcq",
+      "question": "In the student monitoring system, which is the OUTPUT?",
+      "choices": ["A report or warning to the instructor", "Grades, attendance, and quiz results", "Academic records and performance indicators", "Analysis of academic performance"],
+      "answer": 0,
+      "explanation": "The output presents the result to the user."
+    },
+    {
+      "type": "mcq",
+      "question": "In the student monitoring system, identifying students at risk of failing is done by which component?",
+      "choices": ["Input", "Decision-Making", "Knowledge Base", "Feedback"],
+      "answer": 1,
+      "explanation": "The decision-making component selects a result based on the processed information."
+    },
+    {
+      "type": "mcq",
+      "question": "Given: temperature = 39, and the rule is \"if temperature >= 38, print High temperature detected\". What is the output?",
+      "choices": ["Normal temperature", "39", "High temperature detected", "No output"],
+      "answer": 2,
+      "explanation": "39 is greater than or equal to 38, so the first message is printed."
+    },
+    {
+      "type": "mcq",
+      "question": "A warehouse robot avoids obstacles while transporting items with limited human intervention. What type of system is it?",
+      "choices": ["Knowledge-Based System", "Traditional computer system", "Rule-based temperature checker", "Autonomous Intelligent System"],
+      "answer": 3,
+      "explanation": "Autonomous systems select actions based on their surroundings and objectives."
+    },
+    {
+      "type": "mcq",
+      "question": "An email filter learns to identify spam from previous examples. What type of system is it?",
+      "choices": ["Learning-Based System", "Traditional computer system", "Knowledge-Based System", "Autonomous Intelligent System"],
+      "answer": 0,
+      "explanation": "Learning-based systems use data to identify patterns."
+    },
+    {
+      "type": "mcq",
+      "question": "Identifying unusual transactions and possible fraud is an application in which field?",
+      "choices": ["Agriculture", "Banking and Finance", "Education", "Transportation"],
+      "answer": 1,
+      "explanation": "Intelligent systems can detect possible fraudulent activities."
+    },
+    {
+      "type": "mcq",
+      "question": "Monitoring soil conditions is an application in which field?",
+      "choices": ["Healthcare", "Transportation", "Agriculture", "Banking and Finance"],
+      "answer": 2,
+      "explanation": "Agriculture also uses them to identify crop diseases."
+    },
+    {
+      "type": "mcq",
+      "question": "Which is a LIMITATION of intelligent systems?",
+      "choices": ["Faster processing", "Automation", "Availability", "High development cost"],
+      "answer": 3,
+      "explanation": "They may require specialized tools, computing resources, and technical experts."
+    },
+    {
+      "type": "mcq",
+      "question": "Operating continuously beyond human working hours is which advantage?",
+      "choices": ["Availability", "Improved Accuracy", "Better Decision Support", "Transparency"],
+      "answer": 0,
+      "explanation": "Some intelligent systems can operate without the limits of human working hours."
+    },
+    {
+      "type": "mcq",
+      "question": "An AI app collects student records without proper authorization. Which ethical issue is this?",
+      "choices": ["Algorithmic Bias", "Data Privacy", "Transparency", "Human Oversight"],
+      "answer": 1,
+      "explanation": "Data privacy is about protecting personal information."
+    },
+    {
+      "type": "mcq",
+      "question": "An instructor reviews AI-assisted student evaluations. Which ethical principle does this show?",
+      "choices": ["Data Privacy", "Algorithmic Bias", "Human Oversight", "Automation"],
+      "answer": 2,
+      "explanation": "Important decisions should not be left entirely to automated systems."
+    },
+    {
+      "type": "id",
+      "question": "A computer-based system that can collect information, process data, learn, and make decisions to solve a problem. (Two words.)",
+      "answer": "Intelligent System",
+      "accept": ["intelligent systems", "an intelligent system"],
+      "explanation": "Unlike ordinary programs, some can adjust their responses based on new information."
+    },
+    {
+      "type": "id",
+      "question": "The characteristic that means RECEIVING and interpreting information from the environment.",
+      "answer": "Perception",
+      "accept": [],
+      "explanation": "The six characteristics are perception, learning, reasoning, decision-making, adaptability, and problem-solving."
+    },
+    {
+      "type": "id",
+      "question": "The characteristic that means identifying patterns and IMPROVING performance using data or experience.",
+      "answer": "Learning",
+      "accept": [],
+      "explanation": "Learning uses data or experience to improve."
+    },
+    {
+      "type": "id",
+      "question": "The characteristic that means processing information and REACHING CONCLUSIONS.",
+      "answer": "Reasoning",
+      "accept": [],
+      "explanation": "Reasoning leads to conclusions; decision-making selects an action."
+    },
+    {
+      "type": "id",
+      "question": "The characteristic that means SELECTING AN ACTION based on available information.",
+      "answer": "Decision-Making",
+      "accept": ["decision"],
+      "explanation": "Decision-making comes after reasoning about the information."
+    },
+    {
+      "type": "id",
+      "question": "The characteristic that means ADJUSTING behavior when information or conditions change.",
+      "answer": "Adaptability",
+      "accept": ["adaptable", "adaptation"],
+      "explanation": "An adaptable system changes its behavior when conditions change."
+    },
+    {
+      "type": "id",
+      "question": "The characteristic that means identifying SOLUTIONS to a given problem.",
+      "answer": "Problem-Solving",
+      "accept": [],
+      "explanation": "It is the sixth characteristic in the lesson."
+    },
+    {
+      "type": "id",
+      "question": "The broad field of computer science that creates systems able to do tasks that normally require human intelligence. (Abbreviation or full name.)",
+      "answer": "Artificial Intelligence",
+      "accept": ["ai"],
+      "explanation": "Machine Learning and Deep Learning are both under AI."
+    },
+    {
+      "type": "id",
+      "question": "The branch of AI that lets computers learn patterns from data. (Abbreviation or full name.)",
+      "answer": "Machine Learning",
+      "accept": ["ml"],
+      "explanation": "Example: an email system that learns to identify spam."
+    },
+    {
+      "type": "id",
+      "question": "The specialized area of ML that uses neural networks with MULTIPLE LAYERS. (Abbreviation or full name.)",
+      "answer": "Deep Learning",
+      "accept": ["dl"],
+      "explanation": "All Deep Learning belongs to Machine Learning."
+    },
+    {
+      "type": "id",
+      "question": "The field of AI that lets computers process, understand, and generate HUMAN LANGUAGE. (Abbreviation or full name.)",
+      "answer": "Natural Language Processing",
+      "accept": ["nlp"],
+      "explanation": "NLP stands for Natural Language Processing."
+    },
+    {
+      "type": "id",
+      "question": "The technology that lets computers analyze IMAGES and VIDEOS. (Two words.)",
+      "answer": "Computer Vision",
+      "accept": [],
+      "explanation": "Example: checking a rice plant photo for signs of disease."
+    },
+    {
+      "type": "id",
+      "question": "A program that solves problems in a SPECIFIC FIELD using stored knowledge and predefined rules. (Two words.)",
+      "answer": "Expert System",
+      "accept": ["expert systems"],
+      "explanation": "Example: a computer hardware troubleshooting system."
+    },
+    {
+      "type": "id",
+      "question": "The component that STORES facts, rules, and knowledge for the system to use. (Two words.)",
+      "answer": "Knowledge Base",
+      "accept": ["data storage", "knowledge base / data storage", "kb"],
+      "explanation": "It is also called data storage."
+    },
+    {
+      "type": "id",
+      "question": "The component that ANALYZES information by applying rules, algorithms, or learned models. (Two words.)",
+      "answer": "Inference Engine",
+      "accept": ["processing", "processing / inference engine", "processing engine"],
+      "explanation": "It processes the input using the system's available knowledge."
+    },
+    {
+      "type": "id",
+      "question": "The component that PRESENTS the result to the user in a readable format.",
+      "answer": "Output",
+      "accept": ["user interface", "output / user interface"],
+      "explanation": "It may display reports, notifications, predictions, or recommendations."
+    },
+    {
+      "type": "id",
+      "question": "The component that uses new information to IMPROVE future performance.",
+      "answer": "Feedback",
+      "accept": ["learning mechanism", "feedback / learning mechanism", "feedback mechanism"],
+      "explanation": "Example: an expert confirms or corrects a prediction."
+    },
+    {
+      "type": "id",
+      "question": "The type of system that uses STORED facts, rules, and information to answer questions in a particular field.",
+      "answer": "Knowledge-Based System",
+      "accept": ["knowledge based", "knowledge based systems"],
+      "explanation": "Example: a computer troubleshooting system that recommends solutions."
+    },
+    {
+      "type": "id",
+      "question": "The type of intelligent system that performs tasks with LIMITED HUMAN INTERVENTION.",
+      "answer": "Autonomous",
+      "accept": ["autonomous system", "autonomous intelligent system", "autonomous systems", "autonomous intelligent systems"],
+      "explanation": "Example: a warehouse robot that avoids obstacles."
+    },
+    {
+      "type": "id",
+      "question": "The limitation where POOR-QUALITY or incomplete data produces unreliable results. (Two words.)",
+      "answer": "Data Dependency",
+      "accept": ["data dependence"],
+      "explanation": "Intelligent systems depend on the quality of their data."
+    },
+    {
+      "type": "id",
+      "question": "The limitation where unbalanced training data leads to UNFAIR results.",
+      "answer": "Bias",
+      "accept": ["algorithmic bias"],
+      "explanation": "As an ethical issue, it is called algorithmic bias."
+    },
+    {
+      "type": "id",
+      "question": "The advantage of performing REPETITIVE tasks without constant human involvement.",
+      "answer": "Automation",
+      "accept": [],
+      "explanation": "Automation frees people from repetitive work."
+    },
+    {
+      "type": "id",
+      "question": "The ethical issue where users should UNDERSTAND how a system produces its results.",
+      "answer": "Transparency",
+      "accept": ["transparent"],
+      "explanation": "Example: a system that explains its recommendations."
+    },
+    {
+      "type": "id",
+      "question": "The ethical issue where developers and organizations must TAKE RESPONSIBILITY for outcomes.",
+      "answer": "Accountability",
+      "accept": ["accountable"],
+      "explanation": "Example: investigating incorrect AI-generated decisions."
+    },
+    {
+      "type": "tf",
+      "question": "Some intelligent systems can adjust their responses based on previous experiences.",
+      "answer": true,
+      "explanation": "Ordinary programs follow only fixed instructions."
+    },
+    {
+      "type": "tf",
+      "question": "A basic calculator is an example of an intelligent system.",
+      "answer": false,
+      "explanation": "It is a traditional system. AI-powered handwriting recognition is the intelligent system example."
+    },
+    {
+      "type": "tf",
+      "question": "All Deep Learning belongs to Machine Learning.",
+      "answer": true,
+      "explanation": "And Machine Learning belongs to Artificial Intelligence."
+    },
+    {
+      "type": "tf",
+      "question": "All AI systems use Machine Learning or Deep Learning.",
+      "answer": false,
+      "explanation": "Not all AI systems use them. Expert systems, for example, use stored knowledge and predefined rules."
+    },
+    {
+      "type": "tf",
+      "question": "Incorrect or incomplete input can affect the system's output.",
+      "answer": true,
+      "explanation": "That is why the quality of the input is important."
+    },
+    {
+      "type": "tf",
+      "question": "The knowledge base displays the final result to the user.",
+      "answer": false,
+      "explanation": "The output / user interface does that. The knowledge base stores facts, rules, and knowledge."
+    },
+    {
+      "type": "tf",
+      "question": "A decision-making component may produce a prediction, recommendation, or classification.",
+      "answer": true,
+      "explanation": "It may also produce an automated action."
+    },
+    {
+      "type": "tf",
+      "question": "The temperature checker in the lesson automatically learns from its previous results.",
+      "answer": false,
+      "explanation": "It only follows the programmed condition. It does not automatically learn."
+    },
+    {
+      "type": "tf",
+      "question": "Intelligent systems can help manage traffic flow.",
+      "answer": true,
+      "explanation": "They analyze traffic conditions in the field of transportation."
+    },
+    {
+      "type": "tf",
+      "question": "Important decisions should be left entirely to automated systems.",
+      "answer": false,
+      "explanation": "Human oversight means people should still review important decisions."
+    },
+    {
+      "type": "tf",
+      "question": "Intelligent systems are free from security risks.",
+      "answer": false,
+      "explanation": "They may be exposed to data theft, unauthorized access, and other cyber threats."
+    },
+    {
+      "type": "tf",
+      "question": "An intelligent system may give an answer without fully understanding the real-world situation.",
+      "answer": true,
+      "explanation": "This limitation is called limited understanding."
+    },
+    {
+      "type": "tf",
+      "question": "Natural Language Processing is mainly used to analyze images and videos.",
+      "answer": false,
+      "explanation": "That is Computer Vision. NLP works with human language."
+    },
+    {
+      "type": "tf",
+      "question": "A recruitment system that unfairly rejects qualified applicants is an example of algorithmic bias.",
+      "answer": true,
+      "explanation": "It is caused by biased data or system design."
+    }
+  ]
+}
